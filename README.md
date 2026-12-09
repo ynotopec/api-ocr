@@ -126,6 +126,7 @@ graph TD
 ## Ressources complémentaires
 
 - [Diagramme détaillé dans `docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)
+- [Dataset d'évaluation OCR + résultats LightOnOCR-3-4B](eval/README.md)
 - [Fiche Hugging Face officielle](https://huggingface.co/deepseek-ai/DeepSeek-OCR)
 - [Documentation vLLM](https://docs.vllm.ai/)
 - [Guide Prometheus FastAPI Instrumentator](https://github.com/trallard/prometheus-fastapi-instrumentator)

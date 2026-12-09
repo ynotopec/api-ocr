@@ -1,0 +1,47 @@
+[
+  {
+    "nom de l'association": "Association des Parents d'Élèves de l'École Libre de Lempdes",
+    "membres": [
+      {
+        "nom": "LIOGIER Serge",
+        "adresse": "Lotissement d'Armois, 43250 SAINT-FLORINE",
+        "fonction": "Président"
+      },
+      {
+        "nom": "MAGAUD Philippe",
+        "adresse": "",
+        "fonction": "Vice-Président"
+      },
+      {
+        "nom": "MALHOMME Sandrine",
+        "adresse": "",
+        "fonction": "Présidente adjointe"
+      },
+      {
+        "nom": "TITONE Valérie",
+        "adresse": "",
+        "fonction": "Secrétaire"
+      },
+      {
+        "nom": "TROUILLEUR Sylvie",
+        "adresse": "",
+        "fonction": "Vice-Secrétaire"
+      },
+      {
+        "nom": "LOTTE Françoise",
+        "adresse": "43100 BRIUDE",
+        "fonction": "Trésorière"
+      },
+      {
+        "nom de la personne": "MATHILLON",
+        "adresse": "",
+        "fonction": "Vice-Trésorière"
+      },
+      {
+        "nom": "BRUN Marie",
+        "adresse": "",
+        "fonction": "Membre d'honneur"
+      }
+    ]
+  }
+]

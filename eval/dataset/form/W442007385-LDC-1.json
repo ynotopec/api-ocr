@@ -1,0 +1,35 @@
+{
+  "association": {
+    "nom": " ",
+    "membres": [
+      {
+        "nom": "BERREE Hugues",
+        "adresse": "60 rue des Sports 44700 ORVAULT",
+        "fonction": "Présidente",
+        "nationalité": "Française",
+        "profession": "Retraite"
+      },
+      {
+        "nom": "FEVRE",
+        "adresse": "BT 6F 95 rue de la Patouillevre, 44700 ORVAULT",
+        "fonction": "Secrétaire",
+        "nationalité": "Française",
+        "profession": "Retraite"
+      },
+      {
+        "nom": "GAUVRIT Odile",
+        "adresse": "45 rue des Prés Verts 44700 ORVAULT",
+        "fonction": "Trésorière",
+        "nationalité": "Française",
+        "profession": "Retraite"
+      },
+      {
+        "nom": "VINET-PINSON Colette",
+        "adresse": "Rue d'Enghien 44700 ORVAULT",
+        "fonction": "Trésorière Adj",
+        "nationalité": "Française",
+        "profession": "Retraite"
+      }
+    ]
+  }
+}
