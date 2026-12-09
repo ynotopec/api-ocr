@@ -1,0 +1,14 @@
+{
+  "category": "checked_box",
+  "stem": "3",
+  "source": "/home/ai-agent/work/api-ocr/eval/dataset/checked_box/3.png",
+  "image_size": [
+    1755,
+    893
+  ],
+  "output_tokens": 340,
+  "gen_seconds": 22.0,
+  "tokens_per_second": 15.45,
+  "model": "lightonai/LightOnOCR-3-4B",
+  "decoding": "sample t=0.2 top_p=0.9 repetition_penalty=1.1, thinking=False"
+}

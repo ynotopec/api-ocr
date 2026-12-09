@@ -1,0 +1,14 @@
+{
+  "category": "form",
+  "stem": "W442007385-LDC-1",
+  "source": "/home/ai-agent/work/api-ocr/eval/dataset/form/W442007385-LDC-1.png",
+  "image_size": [
+    759,
+    433
+  ],
+  "output_tokens": 268,
+  "gen_seconds": 15.32,
+  "tokens_per_second": 17.49,
+  "model": "lightonai/LightOnOCR-3-4B",
+  "decoding": "sample t=0.2 top_p=0.9 repetition_penalty=1.1, thinking=False"
+}

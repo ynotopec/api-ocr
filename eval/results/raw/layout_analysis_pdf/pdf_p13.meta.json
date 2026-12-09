@@ -1,0 +1,14 @@
+{
+  "category": "layout_analysis_pdf",
+  "stem": "pdf_p13",
+  "source": "250613_PGTA11-A87_Part1_organisation_sans_annuaire_v3.pdf#page=13",
+  "image_size": [
+    1448,
+    2048
+  ],
+  "output_tokens": 914,
+  "gen_seconds": 57.28,
+  "tokens_per_second": 15.96,
+  "model": "lightonai/LightOnOCR-3-4B",
+  "decoding": "sample t=0.2 top_p=0.9 repetition_penalty=1.1, thinking=False"
+}

@@ -1,0 +1,505 @@
+{
+  "checked_box": {
+    "metric": "exactitude booléennes (4 par image × 5)",
+    "accuracy": 0.3,
+    "accuracy_parsed": 1.0,
+    "correct": 6,
+    "total": 20,
+    "parsed": 6,
+    "unparsed": 14,
+    "per_image": [
+      {
+        "image": 1,
+        "checkboxes": {
+          "Défaut d'accès ou d'adressage": {
+            "expected": false,
+            "found": null
+          },
+          "Destinataire inconnu à l'addresse": {
+            "expected": true,
+            "found": null
+          },
+          "Pli refusé par le destinataire": {
+            "expected": false,
+            "found": null
+          },
+          "Pli avisé et non réclamé": {
+            "expected": false,
+            "found": null
+          }
+        }
+      },
+      {
+        "image": 2,
+        "checkboxes": {
+          "Défaut d'accès ou d'adressage": {
+            "expected": false,
+            "found": null
+          },
+          "Destinataire inconnu à l'addresse": {
+            "expected": true,
+            "found": null
+          },
+          "Pli refusé par le destinataire": {
+            "expected": false,
+            "found": null
+          },
+          "Pli avisé et non réclamé": {
+            "expected": false,
+            "found": null
+          }
+        }
+      },
+      {
+        "image": 3,
+        "checkboxes": {
+          "Défaut d'accès ou d'adressage": {
+            "expected": false,
+            "found": null
+          },
+          "Destinataire inconnu à l'addresse": {
+            "expected": false,
+            "found": null
+          },
+          "Pli refusé par le destinataire": {
+            "expected": false,
+            "found": null
+          },
+          "Pli avisé et non réclamé": {
+            "expected": true,
+            "found": null
+          }
+        }
+      },
+      {
+        "image": 4,
+        "checkboxes": {
+          "Défaut d'accès ou d'adressage": {
+            "expected": false,
+            "found": false
+          },
+          "Destinataire inconnu à l'addresse": {
+            "expected": true,
+            "found": true
+          },
+          "Pli refusé par le destinataire": {
+            "expected": false,
+            "found": false
+          },
+          "Pli avisé et non réclamé": {
+            "expected": false,
+            "found": false
+          }
+        }
+      },
+      {
+        "image": 5,
+        "checkboxes": {
+          "Défaut d'accès ou d'adressage": {
+            "expected": false,
+            "found": false
+          },
+          "Destinataire inconnu à l'addresse": {
+            "expected": true,
+            "found": true
+          },
+          "Pli refusé par le destinataire": {
+            "expected": false,
+            "found": null
+          },
+          "Pli avisé et non réclamé": {
+            "expected": false,
+            "found": null
+          }
+        }
+      }
+    ]
+  },
+  "form": {
+    "metric": "rappel des membres GT (nom complet présent dans la sortie OCR)",
+    "recall": 0.7273,
+    "found": 8,
+    "total": 11,
+    "per_file": [
+      {
+        "file": "W431000181-LDC-4",
+        "membres": [
+          {
+            "nom": "LIOGIER Serge",
+            "nom_trouvé": true,
+            "fonction_trouvée": true,
+            "adresse_trouvée": false
+          },
+          {
+            "nom": "MAGAUD Philippe",
+            "nom_trouvé": true,
+            "fonction_trouvée": true,
+            "adresse_trouvée": true
+          },
+          {
+            "nom": "MALHOMME Sandrine",
+            "nom_trouvé": true,
+            "fonction_trouvée": true,
+            "adresse_trouvée": true
+          },
+          {
+            "nom": "TITONE Valérie",
+            "nom_trouvé": true,
+            "fonction_trouvée": true,
+            "adresse_trouvée": true
+          },
+          {
+            "nom": "TROUILLEUR Sylvie",
+            "nom_trouvé": false,
+            "fonction_trouvée": true,
+            "adresse_trouvée": true
+          },
+          {
+            "nom": "LOTTE Françoise",
+            "nom_trouvé": true,
+            "fonction_trouvée": true,
+            "adresse_trouvée": false
+          },
+          {
+            "nom": "BRUN Marie",
+            "nom_trouvé": true,
+            "fonction_trouvée": true,
+            "adresse_trouvée": true
+          }
+        ]
+      },
+      {
+        "file": "W442007385-LDC-1",
+        "membres": [
+          {
+            "nom": "BERREE Hugues",
+            "nom_trouvé": false,
+            "fonction_trouvée": false,
+            "adresse_trouvée": false
+          },
+          {
+            "nom": "FEVRE",
+            "nom_trouvé": true,
+            "fonction_trouvée": false,
+            "adresse_trouvée": false
+          },
+          {
+            "nom": "GAUVRIT Odile",
+            "nom_trouvé": false,
+            "fonction_trouvée": false,
+            "adresse_trouvée": false
+          },
+          {
+            "nom": "VINET-PINSON Colette",
+            "nom_trouvé": true,
+            "fonction_trouvée": false,
+            "adresse_trouvée": false
+          }
+        ]
+      }
+    ]
+  },
+  "table": {
+    "metric": "rappel références + montants du borderereau",
+    "refs_recall": 0.9,
+    "refs_found": 9,
+    "refs_total": 10,
+    "amounts_recall": 1.0,
+    "amounts_found": 40,
+    "amounts_total": 40,
+    "per_row": [
+      {
+        "reference": "011165251190",
+        "reference_trouvée": true,
+        "montants": [
+          {
+            "attendu": "33.00",
+            "trouvé": true
+          },
+          {
+            "attendu": "0.00",
+            "trouvé": true
+          },
+          {
+            "attendu": "0.00",
+            "trouvé": true
+          },
+          {
+            "attendu": "33.00",
+            "trouvé": true
+          }
+        ]
+      },
+      {
+        "reference": "011165082119",
+        "reference_trouvée": false,
+        "montants": [
+          {
+            "attendu": "75.00",
+            "trouvé": true
+          },
+          {
+            "attendu": "0.00",
+            "trouvé": true
+          },
+          {
+            "attendu": "0.00",
+            "trouvé": true
+          },
+          {
+            "attendu": "75.00",
+            "trouvé": true
+          }
+        ]
+      },
+      {
+        "reference": "021213246620",
+        "reference_trouvée": true,
+        "montants": [
+          {
+            "attendu": "75.00",
+            "trouvé": true
+          },
+          {
+            "attendu": "0.00",
+            "trouvé": true
+          },
+          {
+            "attendu": "0.00",
+            "trouvé": true
+          },
+          {
+            "attendu": "75.00",
+            "trouvé": true
+          }
+        ]
+      },
+      {
+        "reference": "121221271418",
+        "reference_trouvée": true,
+        "montants": [
+          {
+            "attendu": "75.00",
+            "trouvé": true
+          },
+          {
+            "attendu": "0.00",
+            "trouvé": true
+          },
+          {
+            "attendu": "75.00",
+            "trouvé": true
+          },
+          {
+            "attendu": "0.00",
+            "trouvé": true
+          }
+        ]
+      },
+      {
+        "reference": "011231077741",
+        "reference_trouvée": true,
+        "montants": [
+          {
+            "attendu": "375.00",
+            "trouvé": true
+          },
+          {
+            "attendu": "0",
+            "trouvé": true
+          },
+          {
+            "attendu": "263.92",
+            "trouvé": true
+          },
+          {
+            "attendu": "111.08",
+            "trouvé": true
+          }
+        ]
+      },
+      {
+        "reference": "051231269537",
+        "reference_trouvée": true,
+        "montants": [
+          {
+            "attendu": "75.00",
+            "trouvé": true
+          },
+          {
+            "attendu": "0.00",
+            "trouvé": true
+          },
+          {
+            "attendu": "0.00",
+            "trouvé": true
+          },
+          {
+            "attendu": "75.00",
+            "trouvé": true
+          }
+        ]
+      },
+      {
+        "reference": "051231269960",
+        "reference_trouvée": true,
+        "montants": [
+          {
+            "attendu": "75.0",
+            "trouvé": true
+          },
+          {
+            "attendu": "0.00",
+            "trouvé": true
+          },
+          {
+            "attendu": "0.00",
+            "trouvé": true
+          },
+          {
+            "attendu": "75.00",
+            "trouvé": true
+          }
+        ]
+      },
+      {
+        "reference": "061241300047",
+        "reference_trouvée": true,
+        "montants": [
+          {
+            "attendu": "375.00",
+            "trouvé": true
+          },
+          {
+            "attendu": "0.00",
+            "trouvé": true
+          },
+          {
+            "attendu": "0.00",
+            "trouvé": true
+          },
+          {
+            "attendu": "375.00",
+            "trouvé": true
+          }
+        ]
+      },
+      {
+        "reference": "071241566697",
+        "reference_trouvée": true,
+        "montants": [
+          {
+            "attendu": "375.00",
+            "trouvé": true
+          },
+          {
+            "attendu": "0.00",
+            "trouvé": true
+          },
+          {
+            "attendu": "0.00",
+            "trouvé": true
+          },
+          {
+            "attendu": "375.00",
+            "trouvé": true
+          }
+        ]
+      },
+      {
+        "reference": "101241293638",
+        "reference_trouvée": true,
+        "montants": [
+          {
+            "attendu": "75.00",
+            "trouvé": true
+          },
+          {
+            "attendu": "0.00",
+            "trouvé": true
+          },
+          {
+            "attendu": "0.00",
+            "trouvé": true
+          },
+          {
+            "attendu": "75.00",
+            "trouvé": true
+          }
+        ]
+      }
+    ]
+  },
+  "board": {
+    "metric": "couverture post-its GT + F1 tokens OCR vs GT",
+    "postits_found": 35,
+    "postits_total": 41,
+    "coverage": 0.8537,
+    "token_f1": 0.5849,
+    "precision": 0.6447,
+    "recall": 0.5352,
+    "postits_manquants": [
+      "DB: Connexion à une seule base de connaissance \"utile\" / propre & groupe publie pilote",
+      "Implémentation langFuse",
+      "ETQ Editor, je peux voir les docs intégrés",
+      "ETQ Editor, lorsque j'intègre un/des fichiers, j'ai un retour sur le résultat de la pip d'intégration",
+      "Maquette MyMirai",
+      "Définir des \"champions\" métier qui vont challenger la pertinence des réponses"
+    ],
+    "provenance": "doublon exact du test du 09/12/2026 — sortie réutilisée, inférence non rejouée"
+  },
+  "layout_analysis_requete": {
+    "metric": "similarité de tokens (F1) OCR vs transcription GT",
+    "mean_f1": 0.9855,
+    "per_item": [
+      {
+        "item": "1",
+        "precision": 0.9485,
+        "recall": 0.9915,
+        "f1": 0.9695
+      },
+      {
+        "item": "2",
+        "precision": 0.9861,
+        "recall": 0.9889,
+        "f1": 0.9875
+      },
+      {
+        "item": "3",
+        "precision": 0.9718,
+        "recall": 0.9984,
+        "f1": 0.9849
+      },
+      {
+        "item": "4",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    ]
+  },
+  "layout_analysis_pdf": {
+    "metric": "similarité de tokens (F1) OCR vs couche texte — échantillon 3 pages / 25",
+    "mean_f1": 0.8594,
+    "per_item": [
+      {
+        "page": 1,
+        "precision": 0.8409,
+        "recall": 0.7872,
+        "f1": 0.8132
+      },
+      {
+        "page": 13,
+        "precision": 0.8186,
+        "recall": 1.0,
+        "f1": 0.9002
+      },
+      {
+        "page": 25,
+        "precision": 0.7619,
+        "recall": 1.0,
+        "f1": 0.8649
+      }
+    ]
+  }
+}

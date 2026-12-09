@@ -1,0 +1,9 @@
+{
+  "category": "board",
+  "stem": "PaperBoard",
+  "source": "board/PaperBoard.jpg (= 20260128_182450.jpg, md5 f79bbe62e90aaf3a557a0af6032d4b54, doublon exact testé le 2026-12-09)",
+  "provenance": "sortie réutilisée de ~/work/lightonocr-test/dec2026/20260128_182450.sampled.md (inférence du 09/12/2026, sampling t=0.2 top_p=0.9 repetition_penalty=1.05, 552 tokens)",
+  "model": "lightonai/LightOnOCR-3-4B",
+  "duplicated": true,
+  "note": "inférence non rejouée : image identique à un test antérieur (cf. eval/README.md, doublon n°1)"
+}

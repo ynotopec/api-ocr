@@ -1,0 +1,14 @@
+{
+  "category": "layout_analysis",
+  "stem": "4",
+  "source": "/home/ai-agent/work/api-ocr/eval/dataset/layout_analysis/requete/4.png",
+  "image_size": [
+    903,
+    1272
+  ],
+  "output_tokens": 878,
+  "gen_seconds": 50.59,
+  "tokens_per_second": 17.35,
+  "model": "lightonai/LightOnOCR-3-4B",
+  "decoding": "sample t=0.2 top_p=0.9 repetition_penalty=1.1, thinking=False"
+}

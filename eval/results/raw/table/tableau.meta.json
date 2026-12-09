@@ -1,0 +1,14 @@
+{
+  "category": "table",
+  "stem": "tableau",
+  "source": "/home/ai-agent/work/api-ocr/eval/dataset/table/tableau.png",
+  "image_size": [
+    1211,
+    981
+  ],
+  "output_tokens": 2055,
+  "gen_seconds": 184.96,
+  "tokens_per_second": 11.11,
+  "model": "lightonai/LightOnOCR-3-4B",
+  "decoding": "sample t=0.2 top_p=0.9 repetition_penalty=1.1, thinking=False"
+}
