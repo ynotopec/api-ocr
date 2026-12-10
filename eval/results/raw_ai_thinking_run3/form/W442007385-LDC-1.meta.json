@@ -1,0 +1,11 @@
+{
+  "category": "form",
+  "stem": "W442007385-LDC-1",
+  "model": "ai-thinking",
+  "source": "/home/ai-agent/work/api-ocr/eval/dataset/form/W442007385-LDC-1.png",
+  "seconds": 4.2,
+  "completion_tokens": 244,
+  "prompt_tokens": 384,
+  "decoding": "temperature=0, max_tokens=8192",
+  "error": null
+}

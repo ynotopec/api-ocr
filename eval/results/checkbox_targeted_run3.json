@@ -1,0 +1,240 @@
+{
+  "ai-vision": {
+    "accuracy": 0.55,
+    "correct": 11,
+    "total": 20,
+    "parsed": 17,
+    "unparsed": 3,
+    "per_image": [
+      {
+        "image": 1,
+        "seconds": 1.9,
+        "checkboxes": {
+          "Défaut d'accès ou d'adressage": {
+            "expected": false,
+            "found": true
+          },
+          "Destinataire inconnu à l'addresse": {
+            "expected": true,
+            "found": true
+          },
+          "Pli refusé par le destinataire": {
+            "expected": false,
+            "found": false
+          },
+          "Pli avisé et non réclamé": {
+            "expected": false,
+            "found": false
+          }
+        }
+      },
+      {
+        "image": 2,
+        "seconds": 1.5,
+        "checkboxes": {
+          "Défaut d'accès ou d'adressage": {
+            "expected": false,
+            "found": null
+          },
+          "Destinataire inconnu à l'addresse": {
+            "expected": true,
+            "found": null
+          },
+          "Pli refusé par le destinataire": {
+            "expected": false,
+            "found": null
+          },
+          "Pli avisé et non réclamé": {
+            "expected": false,
+            "found": false
+          }
+        }
+      },
+      {
+        "image": 3,
+        "seconds": 1.9,
+        "checkboxes": {
+          "Défaut d'accès ou d'adressage": {
+            "expected": false,
+            "found": true
+          },
+          "Destinataire inconnu à l'addresse": {
+            "expected": false,
+            "found": false
+          },
+          "Pli refusé par le destinataire": {
+            "expected": false,
+            "found": false
+          },
+          "Pli avisé et non réclamé": {
+            "expected": true,
+            "found": false
+          }
+        }
+      },
+      {
+        "image": 4,
+        "seconds": 1.7,
+        "checkboxes": {
+          "Défaut d'accès ou d'adressage": {
+            "expected": false,
+            "found": true
+          },
+          "Destinataire inconnu à l'addresse": {
+            "expected": true,
+            "found": true
+          },
+          "Pli refusé par le destinataire": {
+            "expected": false,
+            "found": false
+          },
+          "Pli avisé et non réclamé": {
+            "expected": false,
+            "found": false
+          }
+        }
+      },
+      {
+        "image": 5,
+        "seconds": 1.5,
+        "checkboxes": {
+          "Défaut d'accès ou d'adressage": {
+            "expected": false,
+            "found": true
+          },
+          "Destinataire inconnu à l'addresse": {
+            "expected": true,
+            "found": false
+          },
+          "Pli refusé par le destinataire": {
+            "expected": false,
+            "found": false
+          },
+          "Pli avisé et non réclamé": {
+            "expected": false,
+            "found": false
+          }
+        }
+      }
+    ]
+  },
+  "ai-thinking": {
+    "accuracy": 0.75,
+    "correct": 15,
+    "total": 20,
+    "parsed": 18,
+    "unparsed": 2,
+    "per_image": [
+      {
+        "image": 1,
+        "seconds": 5.0,
+        "checkboxes": {
+          "Défaut d'accès ou d'adressage": {
+            "expected": false,
+            "found": true
+          },
+          "Destinataire inconnu à l'addresse": {
+            "expected": true,
+            "found": true
+          },
+          "Pli refusé par le destinataire": {
+            "expected": false,
+            "found": false
+          },
+          "Pli avisé et non réclamé": {
+            "expected": false,
+            "found": false
+          }
+        }
+      },
+      {
+        "image": 2,
+        "seconds": 7.6,
+        "checkboxes": {
+          "Défaut d'accès ou d'adressage": {
+            "expected": false,
+            "found": true
+          },
+          "Destinataire inconnu à l'addresse": {
+            "expected": true,
+            "found": false
+          },
+          "Pli refusé par le destinataire": {
+            "expected": false,
+            "found": false
+          },
+          "Pli avisé et non réclamé": {
+            "expected": false,
+            "found": false
+          }
+        }
+      },
+      {
+        "image": 3,
+        "seconds": 7.4,
+        "checkboxes": {
+          "Défaut d'accès ou d'adressage": {
+            "expected": false,
+            "found": null
+          },
+          "Destinataire inconnu à l'addresse": {
+            "expected": false,
+            "found": null
+          },
+          "Pli refusé par le destinataire": {
+            "expected": false,
+            "found": false
+          },
+          "Pli avisé et non réclamé": {
+            "expected": true,
+            "found": true
+          }
+        }
+      },
+      {
+        "image": 4,
+        "seconds": 5.4,
+        "checkboxes": {
+          "Défaut d'accès ou d'adressage": {
+            "expected": false,
+            "found": false
+          },
+          "Destinataire inconnu à l'addresse": {
+            "expected": true,
+            "found": true
+          },
+          "Pli refusé par le destinataire": {
+            "expected": false,
+            "found": false
+          },
+          "Pli avisé et non réclamé": {
+            "expected": false,
+            "found": false
+          }
+        }
+      },
+      {
+        "image": 5,
+        "seconds": 4.7,
+        "checkboxes": {
+          "Défaut d'accès ou d'adressage": {
+            "expected": false,
+            "found": false
+          },
+          "Destinataire inconnu à l'addresse": {
+            "expected": true,
+            "found": true
+          },
+          "Pli refusé par le destinataire": {
+            "expected": false,
+            "found": false
+          },
+          "Pli avisé et non réclamé": {
+            "expected": false,
+            "found": false
+          }
+        }
+      }
+    ]
+  }
+}

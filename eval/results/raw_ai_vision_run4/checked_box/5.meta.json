@@ -1,0 +1,11 @@
+{
+  "category": "checked_box",
+  "stem": "5",
+  "model": "ai-vision",
+  "source": "/home/ai-agent/work/api-ocr/eval/dataset/checked_box/5.png",
+  "seconds": 3.4,
+  "completion_tokens": 238,
+  "prompt_tokens": 1401,
+  "decoding": "temperature=0, max_tokens=8192",
+  "error": null
+}

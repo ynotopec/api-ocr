@@ -1,0 +1,48 @@
+[ai-vision] table/tableau: 16.0s, 1441 tok
+[ai-vision] form/W431000181-LDC-4: 4.7s, 339 tok
+[ai-vision] form/W442007385-LDC-1: 3.4s, 186 tok
+[ai-vision] checked_box/1: 6.2s, 426 tok
+[ai-vision] checked_box/2: 4.3s, 179 tok
+[ai-vision] checked_box/3: 7.6s, 479 tok
+[ai-vision] checked_box/4: 5.8s, 405 tok
+[ai-vision] checked_box/5: 4.0s, 245 tok
+[ai-vision] layout_analysis/1: 6.6s, 599 tok
+[ai-vision] layout_analysis/2: 6.5s, 560 tok
+[ai-vision] layout_analysis/3: 9.0s, 882 tok
+[ai-vision] layout_analysis/4: 10.1s, 920 tok
+[ai-vision] board/PaperBoard: 23.9s, 720 tok
+[ai-vision] layout_analysis_pdf/pdf_p01: 2.4s, 126 tok
+[ai-vision] layout_analysis_pdf/pdf_p13: 14.5s, 712 tok
+[ai-vision] layout_analysis_pdf/pdf_p25: 1.4s, 58 tok
+[ai-vision] phase1 terminée : 16 ok, 0 erreur, temps total 126s
+[ai-thinking] table/tableau: 16.6s, 1715 tok
+[ai-thinking] form/W431000181-LDC-4: 5.3s, 402 tok
+[ai-thinking] form/W442007385-LDC-1: 4.2s, 244 tok
+[ai-thinking] checked_box/1: 8.0s, 495 tok
+[ai-thinking] checked_box/2: 7.0s, 284 tok
+[ai-thinking] checked_box/3: 9.3s, 558 tok
+[ai-thinking] checked_box/4: 8.4s, 567 tok
+[ai-thinking] checked_box/5: 8.7s, 669 tok
+[ai-thinking] layout_analysis/1: 7.3s, 669 tok
+[ai-thinking] layout_analysis/2: 7.0s, 626 tok
+[ai-thinking] layout_analysis/3: 10.4s, 999 tok
+[ai-thinking] layout_analysis/4: 10.8s, 976 tok
+[ai-thinking] board/PaperBoard: 20.0s, 953 tok
+[ai-thinking] layout_analysis_pdf/pdf_p01: 3.0s, 183 tok
+[ai-thinking] layout_analysis_pdf/pdf_p13: 11.2s, 743 tok
+[ai-thinking] layout_analysis_pdf/pdf_p25: 2.2s, 100 tok
+[ai-thinking] phase1 terminée : 16 ok, 0 erreur, temps total 139s
+
+| Catégorie | LightOnOCR-3-4B | ai-vision | ai-thinking |
+|---|---|---|---|
+| checked_box (exactitude booléennes) | 30% (6/20, 14 non rendus) | 0% (0/20, 20 non rendus) | 0% (0/20, 20 non rendus) |
+| checked_box (états rendus seulement) | 100% | — | — |
+| form (rappel membres GT) | 73% (8/11) | 64% (7/11) | 64% (7/11) |
+| table (rappel références) | 90% | 90% | 90% |
+| table (rappel montants) | 100% | 100% | 98% |
+| board (couverture post-its) | 85% | 95% | 95% |
+| board (F1 tokens) | 58% | 70% | 69% |
+| requête (F1 moyen) | 99% | 98% | 98% |
+| PDF natif (F1 moyen, 3 pages) | 86% | 89% | 90% |
+
+[written] /home/ai-agent/work/api-ocr/eval/results/comparison.json

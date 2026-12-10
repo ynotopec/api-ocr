@@ -73,3 +73,26 @@ de score au changement. Pour toute attribution : n≥3 runs par modèle.
 
 Données : `comparison_run2.log`, `checkbox_run2.log`, run1 conservé dans le commit `70c9451`
 et `results/comparison.json`/`checkbox_targeted.json` (run2, commit suivant).
+
+## Série n=4 (runs 2-5, post-changement) — verdict sur le « petit changement »
+
+`aggregate_runs.py` → `series_report.md` / `series.json`. Critère : run1 (pré-changement,
+n=1) positionné dans l'intervalle [min-max] des 4 runs post-changement. Stabilité inter-runs
+à temperature=0 : ~83 % de similarité texte (donc un run isolé ne prouve rien).
+
+**Effets réels du changement (hors bruit)** :
+- **Latences en baisse ~20-40 %, cohérent sur les 4 runs** : ai-vision 10.8→6.5-8.9 s/item,
+  ai-thinking 12.3→8.7-10.1 s/item. Le gain run2 n'était pas un artefact.
+- **ai-thinking, cases ciblées : amélioration** — run1 65 % sous le min post-changement (70 %),
+  moyenne 80 %, tendance ascendante 70→75→85→90 %.
+- **ai-vision, cases ciblées : régression** — run1 70 % au-dessus du max post-changement (60 %),
+  moyenne 55 % (σ 3,5 %).
+- Décalages systématiques à σ=0 : ai-thinking requête F1 0.975→0.978 (stable ×4), PDF F1
+  ai-vision 0.901→0.890 (stable ×4), board couverture ai-thinking 40/41→39/41 (stable ×4).
+
+**Écart run1↔run2 précédemment rapporté = bruit** (dans l'intervalle post-changement) :
+form, table refs/montants, board F1 (ai-vision), requête/PDF (ai-thinking), board couverture
+(ai-vision). Exception notée : ai-thinking table refs run1=8 < min post-chg=9 (possible gain).
+
+**Constat transversal** : à temperature=0, ~17 % du texte varie entre runs identiques — le
+gateway ne garantit aucun déterminisme ; toute comparaison A/B exige n≥3-4 runs par bras.
