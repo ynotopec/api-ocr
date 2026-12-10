@@ -96,3 +96,23 @@ form, table refs/montants, board F1 (ai-vision), requête/PDF (ai-thinking), boa
 
 **Constat transversal** : à temperature=0, ~17 % du texte varie entre runs identiques — le
 gateway ne garantit aucun déterminisme ; toute comparaison A/B exige n≥3-4 runs par bras.
+
+## Sans champ temperature (défaut gateway) — runs 6-8 vs runs 2-5 (temp=0)
+
+`aggregate_runs.py --runs run6,run7,run8 --out series_notemp` → `series_notemp_report.md`.
+Le champ `temperature` n'est plus envoyé du tout ; le défaut du gateway s'applique.
+
+- **Le défaut n'est pas glouton** : sorties non reproductibles entre runs (stabilité texte
+  78.1 % ai-vision, 72.3 % ai-thinking — vs 82.9 %/82.6 % à temp=0 forcé).
+- **ai-vision : défaut ≈ temp=0.** Toutes les métriques dans l'intervalle temp=0 (cases
+  ciblées 56.7 % vs 55.0 % ; PDF F1 0.894, très légèrement au-dessus du max 0.891). Latences
+  comparables (6.9-7.3 s/item). Aucune raison de changer de comportement pour ai-vision.
+- **ai-thinking : le défaut dégrade les cases ciblées.** Moyenne 68.3 % (σ 14.3 %, plages
+  50-85 %) vs 80 % (σ 7.9 %, 70-90 %) à temp=0 — moyenne **hors** intervalle temp=0. La
+  stabilité des sorties ciblées chute (64.4 % vs 78.8 %). Le reste est équivalent (form,
+  refs, montants, requête 0.978 stable, PDF 0.900 dans les plages).
+- **Recommandation** : pour tout workload OCR sur ce gateway, **toujours envoyer
+  temperature=0 explicitement** — le défaut est échantillonné, non déterministe, et pénalise
+  surtout ai-thinking sur la tâche la plus fragile (états de cases).
+- La régression pré-changement d'ai-vision sur les cases ciblées (run1 70 % > max post 60 %)
+  se confirme dans les deux modes (défaut max 60 % également).

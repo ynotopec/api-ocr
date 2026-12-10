@@ -1,0 +1,445 @@
+{
+  "runs": [
+    "run6",
+    "run7",
+    "run8"
+  ],
+  "modeles": {
+    "ai-vision": {
+      "metrics": [
+        {
+          "metric": "checked_box générique (accuracy)",
+          "values": {
+            "run6": 0.0,
+            "run7": 0.0,
+            "run8": 0.0
+          },
+          "mean": 0.0,
+          "pstdev": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "t0_mean": 0.0,
+          "t0_min": 0.0,
+          "t0_max": 0.0,
+          "mean_in_t0_range": true,
+          "run1": 0.0,
+          "run1_in_range": true
+        },
+        {
+          "metric": "checked_box générique (corrects)",
+          "values": {
+            "run6": 0.0,
+            "run7": 0.0,
+            "run8": 0.0
+          },
+          "mean": 0.0,
+          "pstdev": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "t0_mean": 0.0,
+          "t0_min": 0.0,
+          "t0_max": 0.0,
+          "mean_in_t0_range": true,
+          "run1": 0.0,
+          "run1_in_range": true
+        },
+        {
+          "metric": "checked_box ciblé (accuracy)",
+          "values": {
+            "run6": 0.55,
+            "run7": 0.6,
+            "run8": 0.55
+          },
+          "mean": 0.5667,
+          "pstdev": 0.0236,
+          "min": 0.55,
+          "max": 0.6,
+          "t0_mean": 0.55,
+          "t0_min": 0.5,
+          "t0_max": 0.6,
+          "mean_in_t0_range": true,
+          "run1": 0.7,
+          "run1_in_range": false
+        },
+        {
+          "metric": "checked_box ciblé (corrects)",
+          "values": {
+            "run6": 11.0,
+            "run7": 12.0,
+            "run8": 11.0
+          },
+          "mean": 11.3333,
+          "pstdev": 0.4714,
+          "min": 11.0,
+          "max": 12.0,
+          "t0_mean": 11.0,
+          "t0_min": 10.0,
+          "t0_max": 12.0,
+          "mean_in_t0_range": true,
+          "run1": 14,
+          "run1_in_range": false
+        },
+        {
+          "metric": "form (rappel)",
+          "values": {
+            "run6": 0.5455,
+            "run7": 0.7273,
+            "run8": 0.7273
+          },
+          "mean": 0.6667,
+          "pstdev": 0.0857,
+          "min": 0.5455,
+          "max": 0.7273,
+          "t0_mean": 0.6591,
+          "t0_min": 0.6364,
+          "t0_max": 0.7273,
+          "mean_in_t0_range": true,
+          "run1": 0.7273,
+          "run1_in_range": true
+        },
+        {
+          "metric": "table (refs)",
+          "values": {
+            "run6": 10.0,
+            "run7": 10.0,
+            "run8": 9.0
+          },
+          "mean": 9.6667,
+          "pstdev": 0.4714,
+          "min": 9.0,
+          "max": 10.0,
+          "t0_mean": 9.5,
+          "t0_min": 9.0,
+          "t0_max": 10.0,
+          "mean_in_t0_range": true,
+          "run1": 10.0,
+          "run1_in_range": true
+        },
+        {
+          "metric": "table (montants)",
+          "values": {
+            "run6": 40.0,
+            "run7": 39.0,
+            "run8": 39.0
+          },
+          "mean": 39.3333,
+          "pstdev": 0.4714,
+          "min": 39.0,
+          "max": 40.0,
+          "t0_mean": 39.75,
+          "t0_min": 39.0,
+          "t0_max": 40.0,
+          "mean_in_t0_range": true,
+          "run1": 39.0,
+          "run1_in_range": true
+        },
+        {
+          "metric": "board (couverture)",
+          "values": {
+            "run6": 0.9512,
+            "run7": 0.9512,
+            "run8": 0.9512
+          },
+          "mean": 0.9512,
+          "pstdev": 0.0,
+          "min": 0.9512,
+          "max": 0.9512,
+          "t0_mean": 0.9573,
+          "t0_min": 0.9512,
+          "t0_max": 0.9756,
+          "mean_in_t0_range": true,
+          "run1": 0.9756,
+          "run1_in_range": false
+        },
+        {
+          "metric": "board (F1)",
+          "values": {
+            "run6": 0.7003,
+            "run7": 0.6788,
+            "run8": 0.6946
+          },
+          "mean": 0.6912,
+          "pstdev": 0.0091,
+          "min": 0.6788,
+          "max": 0.7003,
+          "t0_mean": 0.6878,
+          "t0_min": 0.6642,
+          "t0_max": 0.7125,
+          "mean_in_t0_range": true,
+          "run1": 0.6908,
+          "run1_in_range": true
+        },
+        {
+          "metric": "requête (F1 moyen)",
+          "values": {
+            "run6": 0.9867,
+            "run7": 0.9869,
+            "run8": 0.9849
+          },
+          "mean": 0.9862,
+          "pstdev": 0.0009,
+          "min": 0.9849,
+          "max": 0.9869,
+          "t0_mean": 0.9861,
+          "t0_min": 0.9812,
+          "t0_max": 0.99,
+          "mean_in_t0_range": true,
+          "run1": 0.9841,
+          "run1_in_range": false
+        },
+        {
+          "metric": "PDF natif (F1 moyen)",
+          "values": {
+            "run6": 0.9003,
+            "run7": 0.8903,
+            "run8": 0.8907
+          },
+          "mean": 0.8938,
+          "pstdev": 0.0046,
+          "min": 0.8903,
+          "max": 0.9003,
+          "t0_mean": 0.8905,
+          "t0_min": 0.8903,
+          "t0_max": 0.8907,
+          "mean_in_t0_range": false,
+          "run1": 0.9007,
+          "run1_in_range": false
+        }
+      ],
+      "latences": {
+        "run6": {
+          "avg_s": 7.3,
+          "items": 16
+        },
+        "run7": {
+          "avg_s": 7.1,
+          "items": 16
+        },
+        "run8": {
+          "avg_s": 6.9,
+          "items": 16
+        }
+      },
+      "stabilite_inter_runs": 0.7811742513515939,
+      "stabilite_cb": 0.9889797587405438
+    },
+    "ai-thinking": {
+      "metrics": [
+        {
+          "metric": "checked_box générique (accuracy)",
+          "values": {
+            "run6": 0.2,
+            "run7": 0.2,
+            "run8": 0.0
+          },
+          "mean": 0.1333,
+          "pstdev": 0.0943,
+          "min": 0.0,
+          "max": 0.2,
+          "t0_mean": 0.0875,
+          "t0_min": 0.0,
+          "t0_max": 0.2,
+          "mean_in_t0_range": true,
+          "run1": 0.0,
+          "run1_in_range": true
+        },
+        {
+          "metric": "checked_box générique (corrects)",
+          "values": {
+            "run6": 4.0,
+            "run7": 4.0,
+            "run8": 0.0
+          },
+          "mean": 2.6667,
+          "pstdev": 1.8856,
+          "min": 0.0,
+          "max": 4.0,
+          "t0_mean": 1.75,
+          "t0_min": 0.0,
+          "t0_max": 4.0,
+          "mean_in_t0_range": true,
+          "run1": 0.0,
+          "run1_in_range": true
+        },
+        {
+          "metric": "checked_box ciblé (accuracy)",
+          "values": {
+            "run6": 0.5,
+            "run7": 0.85,
+            "run8": 0.7
+          },
+          "mean": 0.6833,
+          "pstdev": 0.1434,
+          "min": 0.5,
+          "max": 0.85,
+          "t0_mean": 0.8,
+          "t0_min": 0.7,
+          "t0_max": 0.9,
+          "mean_in_t0_range": false,
+          "run1": 0.65,
+          "run1_in_range": true
+        },
+        {
+          "metric": "checked_box ciblé (corrects)",
+          "values": {
+            "run6": 10.0,
+            "run7": 17.0,
+            "run8": 14.0
+          },
+          "mean": 13.6667,
+          "pstdev": 2.8674,
+          "min": 10.0,
+          "max": 17.0,
+          "t0_mean": 16.0,
+          "t0_min": 14.0,
+          "t0_max": 18.0,
+          "mean_in_t0_range": false,
+          "run1": 13,
+          "run1_in_range": true
+        },
+        {
+          "metric": "form (rappel)",
+          "values": {
+            "run6": 0.7273,
+            "run7": 0.6364,
+            "run8": 0.6364
+          },
+          "mean": 0.6667,
+          "pstdev": 0.0429,
+          "min": 0.6364,
+          "max": 0.7273,
+          "t0_mean": 0.6364,
+          "t0_min": 0.5455,
+          "t0_max": 0.7273,
+          "mean_in_t0_range": true,
+          "run1": 0.7273,
+          "run1_in_range": true
+        },
+        {
+          "metric": "table (refs)",
+          "values": {
+            "run6": 9.0,
+            "run7": 10.0,
+            "run8": 8.0
+          },
+          "mean": 9.0,
+          "pstdev": 0.8165,
+          "min": 8.0,
+          "max": 10.0,
+          "t0_mean": 9.25,
+          "t0_min": 9.0,
+          "t0_max": 10.0,
+          "mean_in_t0_range": true,
+          "run1": 8.0,
+          "run1_in_range": true
+        },
+        {
+          "metric": "table (montants)",
+          "values": {
+            "run6": 39.0,
+            "run7": 39.0,
+            "run8": 39.0
+          },
+          "mean": 39.0,
+          "pstdev": 0.0,
+          "min": 39.0,
+          "max": 39.0,
+          "t0_mean": 39.0,
+          "t0_min": 39.0,
+          "t0_max": 39.0,
+          "mean_in_t0_range": true,
+          "run1": 39.0,
+          "run1_in_range": true
+        },
+        {
+          "metric": "board (couverture)",
+          "values": {
+            "run6": 0.9512,
+            "run7": 0.9512,
+            "run8": 0.9756
+          },
+          "mean": 0.9593,
+          "pstdev": 0.0115,
+          "min": 0.9512,
+          "max": 0.9756,
+          "t0_mean": 0.9512,
+          "t0_min": 0.9512,
+          "t0_max": 0.9512,
+          "mean_in_t0_range": false,
+          "run1": 0.9756,
+          "run1_in_range": true
+        },
+        {
+          "metric": "board (F1)",
+          "values": {
+            "run6": 0.7025,
+            "run7": 0.7014,
+            "run8": 0.6675
+          },
+          "mean": 0.6905,
+          "pstdev": 0.0162,
+          "min": 0.6675,
+          "max": 0.7025,
+          "t0_mean": 0.7067,
+          "t0_min": 0.6914,
+          "t0_max": 0.7245,
+          "mean_in_t0_range": false,
+          "run1": 0.7258,
+          "run1_in_range": false
+        },
+        {
+          "metric": "requête (F1 moyen)",
+          "values": {
+            "run6": 0.9774,
+            "run7": 0.9778,
+            "run8": 0.9778
+          },
+          "mean": 0.9777,
+          "pstdev": 0.0002,
+          "min": 0.9774,
+          "max": 0.9778,
+          "t0_mean": 0.9778,
+          "t0_min": 0.9778,
+          "t0_max": 0.9778,
+          "mean_in_t0_range": false,
+          "run1": 0.9748,
+          "run1_in_range": false
+        },
+        {
+          "metric": "PDF natif (F1 moyen)",
+          "values": {
+            "run6": 0.8998,
+            "run7": 0.8998,
+            "run8": 0.8994
+          },
+          "mean": 0.8997,
+          "pstdev": 0.0002,
+          "min": 0.8994,
+          "max": 0.8998,
+          "t0_mean": 0.9001,
+          "t0_min": 0.8994,
+          "t0_max": 0.9003,
+          "mean_in_t0_range": true,
+          "run1": 0.8998,
+          "run1_in_range": true
+        }
+      ],
+      "latences": {
+        "run6": {
+          "avg_s": 11.5,
+          "items": 16
+        },
+        "run7": {
+          "avg_s": 9.1,
+          "items": 16
+        },
+        "run8": {
+          "avg_s": 9.3,
+          "items": 16
+        }
+      },
+      "stabilite_inter_runs": 0.7225400270576895,
+      "stabilite_cb": 0.6438549563951188
+    }
+  }
+}

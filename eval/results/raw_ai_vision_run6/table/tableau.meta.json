@@ -1,0 +1,11 @@
+{
+  "category": "table",
+  "stem": "tableau",
+  "model": "ai-vision",
+  "source": "/home/ai-agent/work/api-ocr/eval/dataset/table/tableau.png",
+  "seconds": 15.8,
+  "completion_tokens": 1422,
+  "prompt_tokens": 1227,
+  "decoding": "temperature=0, max_tokens=8192",
+  "error": null
+}

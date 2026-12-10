@@ -207,10 +207,10 @@ def main() -> None:
         sep = "|---" * (len(runs) + 4) + "|"
         if args.baseline_temp0 and temp0_comp:
             hdr += " t=0 moy | t=0 min–max | Moy. dans l'intervalle t=0 ? |"
-            sep += "|---|---|---|"
+            sep += "---|---|---|"
         if args.with_run1:
             hdr += " Run1 | Run1 dans l'intervalle ? |"
-            sep += "|---|---|"
+            sep += "---|---|"
         lines.append(hdr)
         lines.append(sep)
         for row in stats_rows:
