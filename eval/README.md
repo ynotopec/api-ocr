@@ -49,3 +49,20 @@ associé de son ground truth (GT) quand il en existe un.
 ```
 
 Les sorties brutes sont dans `eval/results/raw/`, le rapport dans `eval/results/report.md`.
+
+## Comparaison 3 modèles (2026-12-09)
+
+`eval/compare_api_models.py` compare LightOnOCR-3-4B (local) aux modèles gateway
+`ai-vision` et `ai-thinking` (api-llm-custom.ailab.infocepo.com) sur les mêmes items,
+les mêmes GT, le même scorer :
+
+```bash
+~/work/lightonocr-test/.venv/bin/python eval/compare_api_models.py            # complet
+~/work/lightonocr-test/.venv/bin/python eval/compare_api_models.py --resume   # saute les items déjà produits
+~/work/lightonocr-test/.venv/bin/python eval/compare_api_models.py --phase2-only  # re-scoring seul
+```
+
+Résultats : `eval/results/comparison_report.md` (tableau + aide à la décision),
+`comparison.json`, `checkbox_targeted.json` (retest cases à cocher avec prompt ciblé),
+sorties brutes dans `results/raw_ai_vision*/` et `results/raw_ai_thinking*/`
+(latences et tokens dans les `.meta.json`).

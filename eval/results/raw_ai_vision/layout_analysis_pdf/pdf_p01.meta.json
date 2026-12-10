@@ -1,0 +1,11 @@
+{
+  "category": "layout_analysis_pdf",
+  "stem": "pdf_p01",
+  "model": "ai-vision",
+  "source": "/home/ai-agent/work/api-ocr/eval/results/_tmp_pdf_p01.png",
+  "seconds": 5.7,
+  "completion_tokens": 126,
+  "prompt_tokens": 3845,
+  "decoding": "temperature=0, max_tokens=8192",
+  "error": null
+}
