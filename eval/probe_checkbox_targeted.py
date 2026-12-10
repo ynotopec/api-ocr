@@ -41,7 +41,9 @@ for model in ("ai-vision", "ai-thinking"):
         body = {"model": model, "messages": [{"role": "user", "content": [
             {"type": "text", "text": PROMPT},
             {"type": "image_url", "image_url": {"url": f"data:image/png;base64,{base64.b64encode(p.read_bytes()).decode()}"}},
-        ]}], "max_tokens": 400, "temperature": 0}
+        ]}], "max_tokens": 400}
+        if "--no-temp" not in sys.argv:
+            body["temperature"] = 0
         req = urllib.request.Request(f"{base}/chat/completions", data=json.dumps(body).encode(),
                                      headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"})
         t0 = time.perf_counter()

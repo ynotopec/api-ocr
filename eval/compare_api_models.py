@@ -78,8 +78,9 @@ def call_gateway(model: str, img_bytes: bytes, mime: str,
             ],
         }],
         "max_tokens": 8192,
-        "temperature": 0,
     }
+    if "--no-temp" not in sys.argv:
+        body["temperature"] = 0
     last_err = None
     for attempt in range(2):
         req = urllib.request.Request(
