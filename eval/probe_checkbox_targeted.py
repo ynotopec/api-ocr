@@ -10,8 +10,13 @@ import time
 import urllib.request
 from pathlib import Path
 
-EVAL = Path.home() / "work" / "api-ocr" / "eval"
+EVAL = Path(__file__).resolve().parent
 RESULTS = EVAL / "results"
+
+TAG = ""
+if "--tag" in sys.argv:
+    TAG = sys.argv[sys.argv.index("--tag") + 1]
+SUF = f"_{TAG}" if TAG else ""
 
 cfg = Path.home() / ".hermes" / "config.yaml"
 text = cfg.read_text(encoding="utf-8")
@@ -46,7 +51,7 @@ for model in ("ai-vision", "ai-thinking"):
         content = d["choices"][0]["message"].get("content") or ""
         if isinstance(content, list):
             content = "".join(x.get("text", "") for x in content if isinstance(x, dict))
-        out_dir = RESULTS / f"raw_{model.replace('-', '_')}_cb"
+        out_dir = RESULTS / f"raw_{model.replace('-', '_')}_cb{SUF}"
         out_dir.mkdir(parents=True, exist_ok=True)
         (out_dir / f"{n}.md").write_text(content, encoding="utf-8")
         row = {}
@@ -69,7 +74,7 @@ for model in ("ai-vision", "ai-thinking"):
         "parsed": parsed, "unparsed": total - parsed, "per_image": per_image,
     }
 
-(RESULTS / "checkbox_targeted.json").write_text(
+(RESULTS / f"checkbox_targeted{SUF}.json").write_text(
     json.dumps(summary, indent=2, ensure_ascii=False), encoding="utf-8")
 print("\n=== résumé prompt ciblé ===")
 for m, s in summary.items():

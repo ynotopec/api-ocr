@@ -51,6 +51,11 @@ OCR_PROMPT = ("Transcris intégralement le texte visible dans cette image. "
 
 MODELS = ["ai-vision", "ai-thinking"]
 
+TAG = ""
+if "--tag" in sys.argv:
+    TAG = sys.argv[sys.argv.index("--tag") + 1]
+SUF = f"_{TAG}" if TAG else ""
+
 
 def gateway_config() -> tuple[str, str]:
     import os
@@ -116,7 +121,7 @@ def run_phase1() -> None:
         pdf_jobs.append(("layout_analysis_pdf", f"pdf_p{p + 1:02d}", tmp, "image/png"))
 
     for model in MODELS:
-        out_root = RESULTS / f"raw_{model.replace('-', '_')}"
+        out_root = RESULTS / f"raw_{model.replace('-', '_')}{SUF}"
         total_t = 0.0
         n_ok = n_err = 0
         jobs = [(cat, Path(DATASET / rel).stem, DATASET / rel) for cat, rel in ITEMS]
@@ -172,10 +177,10 @@ def run_phase2() -> None:
     results = {
         "lightonocr-3-4b": score_all(RESULTS / "raw",
                                      "doublon exact du test du 09/12 — sortie réutilisée (échantillonnée)"),
-        "ai-vision": score_all(RESULTS / "raw_ai_vision", "inférence API fraîche 2026-12-09"),
-        "ai-thinking": score_all(RESULTS / "raw_ai_thinking", "inférence API fraîche 2026-12-09"),
+        "ai-vision": score_all(RESULTS / f"raw_ai_vision{SUF}", "inférence API fraîche 2026-12-09"),
+        "ai-thinking": score_all(RESULTS / f"raw_ai_thinking{SUF}", "inférence API fraîche 2026-12-09"),
     }
-    (RESULTS / "comparison.json").write_text(
+    (RESULTS / f"comparison{SUF}.json").write_text(
         json.dumps(results, indent=2, ensure_ascii=False), encoding="utf-8")
 
     # table markdown console
