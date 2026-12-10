@@ -39,3 +39,37 @@ Données brutes : `comparison.json`, `checkbox_targeted.json`, `raw_ai_vision*/`
 - **`ai-thinking`** : très proche, meilleur F1 board (0.726), réussit l'image 3 (sticker à l'envers) que les autres ratent ; moins régulier sur les cases (3 états non rendus).
 - **`LightOnOCR-3-4B`** : compétitif et excellent sur documents dactylographiés et montants (40/40), mais désavantagé structurellement sur les cases à cocher (pas de prompt), plus lent par item, et exige un slot GPU dédié + pré-rotation des scans à plat.
 - **Échantillon** : 16 items, GT checked_box identiques sur 4 images/5 — comparisons à confirmer sur un dataset plus large avant engagement définitif.
+
+## Run2 (2026-12-10) — retest après « petit changement » gateway
+
+Mêmes items/paramètres (temperature=0), re-run complet après modification côté gateway
+(non précisée). Latences en baisse : ai-vision 10.8→8.9 s/item, ai-thinking 12.3→10.1 s/item.
+
+**Non-déterminisme mesuré** : malgré temperature=0, 15/16 items diffèrent pour ai-vision et
+12/16 pour ai-thinking (similarité run1↔run2 descend à 8-33 % sur plusieurs sorties). Le
+gateway ne garantit pas un décodage déterministe ; un run isolé ne peut pas attribuer un écart
+de score au changement. Pour toute attribution : n≥3 runs par modèle.
+
+**Scores run1 → run2** :
+
+| Métrique | ai-vision | ai-thinking |
+|---|---|---|
+| checked_box générique | 0 % = | 0 % → **20 %** (image 1 : 4/4 états rendus, corrects) |
+| checked_box ciblé | 70 % → **55 %** (11/20, 4 non rendus) | 65 % → **70 %** (14/20, 4 non rendus) |
+| form rappel | 73 % → **64 %** (LIOGIER désormais manqué) | 73 % = |
+| table refs | 10 → 9 | 8 → **10** |
+| table montants | 39 = | 39 = |
+| board couverture | 98 % → 95 % (39/41) | 98 % → 95 % (39/41) |
+| board F1 | 0.691 → 0.673 | 0.726 → 0.718 |
+| requête F1 | 0.984 → **0.987** | 0.975 → **0.978** |
+| PDF F1 | 0.901 → 0.891 | 0.900 = |
+
+**Dérives notables** :
+- ai-thinking ciblé par image : `3→4, 1→2, 4→0, 3→4, 2→4` — l'image 3 (sticker à l'envers),
+  réussite unique du run1 (4/4), tombe à **0/4** au run2. Non reproductible d'un run à l'autre.
+- ai-vision ciblé par image : `3→3, 2→1, 3→2, 4→3, 2→2` — régression diffuse.
+- board run2 : les 2 modèles manquent les mêmes 2 post-its (« Implémentation langFuse »,
+  « Définir les personnes → c'est quoi les besoins ? »).
+
+Données : `comparison_run2.log`, `checkbox_run2.log`, run1 conservé dans le commit `70c9451`
+et `results/comparison.json`/`checkbox_targeted.json` (run2, commit suivant).

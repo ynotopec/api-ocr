@@ -1,20 +1,12 @@
-L’activation du plan se déroule selon le schéma suivant :
+L'activation du plan se déroule selon le schéma suivant :
 
 | Émetteur | Service à prévenir | Moyens privilégiés |
-| --- | --- | --- |
-|  |  | Téléphone | Mail |
-| Gestionnaire routier et/ou Forces de l’ordre | Coordonnateur (DDT 49) | X |  |
-| Cofiroute et ASF | 107.7 |  | X |
-| Coordonnateur (DDT 49) | Gestionnaires (Département 49, ASF, COFIROUTE, Ville d'Angers/ALM, DIR Ouest) | X |  |
-|  | Forces de l’ordre |  |  |
-|  | Préfecture | X |  |
-|  | MIRCZ Ouest | X |  |
-|  | MZDS | X | X |
-|  | Mairies concernées | X | X |
-|  | Fédérations de transporteurs |  | X |
-|  | SDIS | X |  |
-|  | SAMU | X |  |
-| CPZCR Ouest | Liste de diffusion zonale du CPZCR |  | X |
+| :--- | :--- | :---: | :---: |
+| | | **Téléphone** | **Mail** |
+| Gestionnaire routier et/ou Forces de l’ordre | Coordonnateur (DDT 49) | X | |
+| Cofiroute et ASF | 107.7 | | X |
+| Coordonnateur (DDT 49) | Gestionnaires (Département 49, ASF, COFIROUTE, Ville d'Angers/ALM, DIR Ouest)<br>Forces de l’ordre<br>Préfecture<br>MIRCZ Ouest<br>MZDS<br>Mairies concernées<br>Fédérations de transporteurs<br>SDIS<br>SAMU | X<br><br>X<br>X<br>X<br>X<br><br>X<br>X | <br><br><br><br>X<br>X<br>X<br><br> |
+| CPZCR Ouest | Liste de diffusion zonale du CPZCR | | X |
 
 *e. Le cas particulier des manifestations sur voies sur berges*
 
@@ -30,6 +22,5 @@ En dehors de cette procédure, le délai de mise en place des fermetures est d�
 
 Les retours d’expérience ont permis de définir des modalités de fermetures fonctionnelles, présentées en annexe dans le schéma « Fermeture des accès voies sur berges lors des manifestations » de mars 2023, ainsi que les logigrammes suivants des actions des différents intervenants lors de la fermeture et de la ré-ouverture de la voie sur berge.
 
-Plan de Gestion de Trafic A11 – A87-RD 323 - RD523 juin 2025 - *Partie 1 : Organisation*
-
+Plan de Gestion de Trafic A11 – A87-RD 323 - RD523 juin 2025 - Partie 1 : Organisation
 13

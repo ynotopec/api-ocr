@@ -3,8 +3,8 @@
   "stem": "2",
   "model": "ai-thinking",
   "source": "/home/ai-agent/work/api-ocr/eval/dataset/layout_analysis/requete/2.png",
-  "seconds": 8.0,
-  "completion_tokens": 620,
+  "seconds": 7.2,
+  "completion_tokens": 621,
   "prompt_tokens": 1168,
   "decoding": "temperature=0, max_tokens=8192",
   "error": null

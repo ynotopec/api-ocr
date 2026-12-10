@@ -3,8 +3,8 @@
   "stem": "3",
   "model": "ai-vision",
   "source": "/home/ai-agent/work/api-ocr/eval/dataset/checked_box/3.png",
-  "seconds": 13.6,
-  "completion_tokens": 457,
+  "seconds": 7.3,
+  "completion_tokens": 448,
   "prompt_tokens": 1589,
   "decoding": "temperature=0, max_tokens=8192",
   "error": null

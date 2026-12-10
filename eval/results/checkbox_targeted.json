@@ -1,14 +1,14 @@
 {
   "ai-vision": {
-    "accuracy": 0.7,
-    "correct": 14,
+    "accuracy": 0.55,
+    "correct": 11,
     "total": 20,
-    "parsed": 20,
-    "unparsed": 0,
+    "parsed": 16,
+    "unparsed": 4,
     "per_image": [
       {
         "image": 1,
-        "seconds": 2.0,
+        "seconds": 2.7,
         "checkboxes": {
           "Défaut d'accès ou d'adressage": {
             "expected": false,
@@ -34,15 +34,15 @@
         "checkboxes": {
           "Défaut d'accès ou d'adressage": {
             "expected": false,
-            "found": true
+            "found": null
           },
           "Destinataire inconnu à l'addresse": {
             "expected": true,
-            "found": false
+            "found": null
           },
           "Pli refusé par le destinataire": {
             "expected": false,
-            "found": false
+            "found": null
           },
           "Pli avisé et non réclamé": {
             "expected": false,
@@ -52,7 +52,7 @@
       },
       {
         "image": 3,
-        "seconds": 2.9,
+        "seconds": 2.7,
         "checkboxes": {
           "Défaut d'accès ou d'adressage": {
             "expected": false,
@@ -60,7 +60,7 @@
           },
           "Destinataire inconnu à l'addresse": {
             "expected": false,
-            "found": false
+            "found": null
           },
           "Pli refusé par le destinataire": {
             "expected": false,
@@ -74,11 +74,11 @@
       },
       {
         "image": 4,
-        "seconds": 1.9,
+        "seconds": 2.4,
         "checkboxes": {
           "Défaut d'accès ou d'adressage": {
             "expected": false,
-            "found": false
+            "found": true
           },
           "Destinataire inconnu à l'addresse": {
             "expected": true,
@@ -96,7 +96,7 @@
       },
       {
         "image": 5,
-        "seconds": 2.3,
+        "seconds": 2.2,
         "checkboxes": {
           "Défaut d'accès ou d'adressage": {
             "expected": false,
@@ -119,19 +119,19 @@
     ]
   },
   "ai-thinking": {
-    "accuracy": 0.65,
-    "correct": 13,
+    "accuracy": 0.7,
+    "correct": 14,
     "total": 20,
-    "parsed": 17,
-    "unparsed": 3,
+    "parsed": 16,
+    "unparsed": 4,
     "per_image": [
       {
         "image": 1,
-        "seconds": 3.9,
+        "seconds": 4.0,
         "checkboxes": {
           "Défaut d'accès ou d'adressage": {
             "expected": false,
-            "found": true
+            "found": false
           },
           "Destinataire inconnu à l'addresse": {
             "expected": true,
@@ -149,7 +149,7 @@
       },
       {
         "image": 2,
-        "seconds": 6.1,
+        "seconds": 5.9,
         "checkboxes": {
           "Défaut d'accès ou d'adressage": {
             "expected": false,
@@ -165,39 +165,39 @@
           },
           "Pli avisé et non réclamé": {
             "expected": false,
-            "found": null
+            "found": false
           }
         }
       },
       {
         "image": 3,
-        "seconds": 7.3,
+        "seconds": 7.1,
         "checkboxes": {
           "Défaut d'accès ou d'adressage": {
             "expected": false,
-            "found": false
+            "found": null
           },
           "Destinataire inconnu à l'addresse": {
             "expected": false,
-            "found": false
+            "found": null
           },
           "Pli refusé par le destinataire": {
             "expected": false,
-            "found": false
+            "found": null
           },
           "Pli avisé et non réclamé": {
             "expected": true,
-            "found": true
+            "found": null
           }
         }
       },
       {
         "image": 4,
-        "seconds": 5.6,
+        "seconds": 5.5,
         "checkboxes": {
           "Défaut d'accès ou d'adressage": {
             "expected": false,
-            "found": true
+            "found": false
           },
           "Destinataire inconnu à l'addresse": {
             "expected": true,
@@ -215,7 +215,7 @@
       },
       {
         "image": 5,
-        "seconds": 6.6,
+        "seconds": 4.8,
         "checkboxes": {
           "Défaut d'accès ou d'adressage": {
             "expected": false,
@@ -227,11 +227,11 @@
           },
           "Pli refusé par le destinataire": {
             "expected": false,
-            "found": null
+            "found": false
           },
           "Pli avisé et non réclamé": {
             "expected": false,
-            "found": null
+            "found": false
           }
         }
       }

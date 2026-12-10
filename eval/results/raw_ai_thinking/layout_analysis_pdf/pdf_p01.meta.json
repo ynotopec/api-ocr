@@ -3,8 +3,8 @@
   "stem": "pdf_p01",
   "model": "ai-thinking",
   "source": "/home/ai-agent/work/api-ocr/eval/results/_tmp_pdf_p01.png",
-  "seconds": 6.6,
-  "completion_tokens": 204,
+  "seconds": 6.0,
+  "completion_tokens": 183,
   "prompt_tokens": 3844,
   "decoding": "temperature=0, max_tokens=8192",
   "error": null

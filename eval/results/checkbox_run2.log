@@ -1,0 +1,14 @@
+[ai-vision] image 1: 2.7s — 3/4 correct, 0 non rendus
+[ai-vision] image 2: 2.4s — 1/4 correct, 3 non rendus
+[ai-vision] image 3: 2.7s — 2/4 correct, 1 non rendus
+[ai-vision] image 4: 2.4s — 3/4 correct, 0 non rendus
+[ai-vision] image 5: 2.2s — 2/4 correct, 0 non rendus
+[ai-thinking] image 1: 4.0s — 4/4 correct, 0 non rendus
+[ai-thinking] image 2: 5.9s — 2/4 correct, 0 non rendus
+[ai-thinking] image 3: 7.1s — 0/4 correct, 4 non rendus
+[ai-thinking] image 4: 5.5s — 4/4 correct, 0 non rendus
+[ai-thinking] image 5: 4.8s — 4/4 correct, 0 non rendus
+
+=== résumé prompt ciblé ===
+ai-vision: 55% (11/20), 4 états non rendus
+ai-thinking: 70% (14/20), 4 états non rendus

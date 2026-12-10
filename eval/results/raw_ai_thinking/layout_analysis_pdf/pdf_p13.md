@@ -1,18 +1,18 @@
 L'activation du plan se déroule selon le schéma suivant :
 
 Émetteur | Service à prévenir | Moyens privilégiés
-Moyens privilégiés : Téléphone | Mail
+| Téléphone | Mail
 Gestionnaire routier et/ou Forces de l'ordre | Coordonnateur (DDT 49) | X |
 Cofiroute et ASF | 107.7 | | X
 Coordonnateur (DDT 49) | Gestionnaires (Département 49, ASF, COFIROUTE, Ville d'Angers/ALM, DIR Ouest) | X |
-| Forces de l'ordre | | |
-| Préfecture | X | |
-| MIRCZ Ouest | X | |
-| MZDS | X | X |
-| Mairies concernées | X | X |
-| Fédérations de transporteurs | | X |
-| SDIS | X | |
-| SAMU | X | |
+| Forces de l'ordre | X |
+| Préfecture | X |
+| MIRCZ Ouest | X |
+| MZDS | X | X
+| Mairies concernées | X | X
+| Fédérations de transporteurs | | X
+| SDIS | X |
+| SAMU | X |
 CPZCR Ouest | Liste de diffusion zonale du CPZCR | | X
 
 e. Le cas particulier des manifestations sur voies sur berges
