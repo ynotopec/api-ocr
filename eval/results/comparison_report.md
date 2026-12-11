@@ -115,28 +115,34 @@ Le champ `temperature` n'est plus envoyé du tout ; le défaut du gateway s'appl
   temperature=0 explicitement** — le défaut est échantillonné, non déterministe, et pénalise
   surtout ai-thinking sur la tâche la plus fragile (états de cases).
 - La régression pré-changement d'ai-vision sur les cases ciblées (run1 70 % > max post 60 %)
-  se confirme dans les deux modes (défaut max 60 % également).## Tableau synthétique final — décision OCR (dataset « OCR-TO SEND », 2026-12-10)
+  se confirme dans les deux modes (défaut max 60 % également).
+
+## Tableau synthétique final — décision OCR (dataset « OCR-TO SEND », 2026-12-11)
 
 Trois moteurs, un dataset, ground truth figé dans `eval/dataset/`. Gateway : n=4 runs temp=0
-(run2-5) et n=3 runs défaut (run6-8) ; LightOnOCR : inférence unique (sampling t=0.2,
-repetition_penalty, resize 2048). Cases ciblées gateway = probe dédié (prompt demandant
-l'état de chaque case) ; LightOnOCR non sondé en mode ciblé (cf. note ①).
+(run2-5) et n=3 runs défaut (run6-8). **LightOnOCR : n=3 runs transcription (série de variance)
++ probe `grounding`** (sampling t=0.2, repetition_penalty, resize 2048). Cases ciblées gateway
+= probe dédié ; LightOnOCR n'accepte pas de prompt libre (hors distribution selon sa carte
+modèle) → testé en mode `grounding`, son seul mode structuré.
 
 | Critère | **LightOnOCR-3-4B** (local, GPU) | **ai-vision** (gateway, temp=0) | **ai-thinking** (gateway, temp=0) |
 |---|---|---|---|
-| Cases à cocher — prompt générique (20 états) | **30 %** (6/20 ; 100 % des états rendus sont justes) | 0 % (ne rend aucun état) | 9 % (1,75/20) |
-| Cases à cocher — prompt ciblé (① gateway seulement) | n/m | 55 % (σ 3,5) | **80 %** (σ 7,9 ; 70→90 ↗) |
-| Form — rappel membres GT | **73 %** (8/11) | 66 % (9,5/11 éq.) | 64 % |
-| Table — références / montants | 90 % (9/10) / **100 %** (40/40) | **95 %** (9,5/10) / 99 % | 92 % / 98 % |
-| Board — couverture post-its | 85 % (35/41) | **96 %** | 95 % |
-| Board — F1 tokens | 0,58 | 0,69 | **0,71** |
-| Requête — F1 tokens | **0,986** | **0,986** | 0,978 |
-| PDF natif — F1 tokens | 0,86 | 0,89 | **0,90** |
-| Latence | ~40 s/item (5-185 s selon taille), 11-17 tok/s | **6,5-8,9 s/item** | 8,7-10,1 s/item |
-| Sensibilité température | sampling imposé (greedy = boucles sur scans) | indifférent (défaut ≈ temp=0) | **défaut dégradé** (cases 68 %, σ 14) |
+| Cases — prompt générique (20 états) | 23 % (σ 9 ; 10–30) | 0 % (ne rend aucun état) | 9 % (1,75/20) |
+| Cases — prompt ciblé / structuré | 20 % grounding (présence seule, sans état) | 55 % (σ 3,5) | **80 %** (σ 7,9 ; 70→90 ↗) |
+| Form — rappel membres GT | **73 %** (σ 0) | 66 % | 64 % |
+| Table — réf. / montants | 90 % (σ 0) / **100 %** (σ 0) | **95 %** / 99 % | 92 % / 98 % |
+| Board — couverture / F1 | 87 % (σ 1) / 0,57 (σ 0,03) | **96 %** / 0,69 | 95 % / **0,71** |
+| Requête — F1 tokens | **0,986** (σ 0,001) | **0,986** | 0,978 |
+| PDF natif — F1 tokens | 0,858 (σ 0,001) | 0,89 | **0,90** |
+| Stabilité inter-runs (doc. dactylo) | **σ≈0 — plus reproductible que le gateway** | similarité texte 83 % | similarité texte 83 % |
+| Latence | ~40 s/item (5-185 s), 11-17 tok/s | **6,5-8,9 s/item** | 8,7-10,1 s/item |
+| Sensibilité température | sampling imposé (greedy = boucles) | indifférent | **défaut dégradé** (cases 68 %, σ 14) |
 
-① Le probe « cases ciblées » (prompt dédié) n'a été lancé que sur les modèles gateway ;
-le 30 % de LightOnOCR correspond au prompt générique, même protocole que le 0 %/9 % gateway.
+① LightOnOCR ne peut pas recevoir le prompt libre du gateway (carte modèle : prompt vide ou
+`grounding` uniquement). Son test « ciblé » est donc le mode `grounding` — qui rend la
+*présence* de cases (`<input type="checkbox">`) mais jamais leur *état* (attribut `checked`
+jamais émis sur les 5 images). Le 23 % générique est la moyenne de 3 runs transcription
+(σ 9,4 ; run2 retombe à 10 %).
 
 ### Conclusion
 
@@ -147,10 +153,12 @@ le 30 % de LightOnOCR correspond au prompt générique, même protocole que le 0
    sauf cases à cocher (55 %). À réserver au volume/transcription simple.
 3. **Toujours envoyer `temperature=0` explicitement** : le défaut du gateway est échantillonné
    (stabilité inter-runs 72-78 %) et fait chute ai-thinking sur les cases (80→68 %, σ doublé).
-4. **LightOnOCR-3-4B garde une niche locale** : seul moteur qui rend des états de cases avec
-   un prompt générique (30 % vs ~0), meilleur rappel form (73 %) et montants table (100 %),
-   et déjà éprouvé sur manuscrits/Cerfa (test du 09/12). Mais 4-6× plus lent (~40 s/item),
-   F1 board faible (0,58), et configuration critique (sampling + repetition_penalty +
-   redressement des scans ; greedy = boucles infinies).
+4. **LightOnOCR-3-4B : niche locale, variance mesurée** — très stable sur documents
+   dactylographiés (form/table/requête/PDF σ≈0, **plus reproductible que le gateway à temp=0**),
+   meilleur rappel form (73 %) et montants table (100 %). Mais faible et instable sur les cases
+   (générique 23 % σ 9 ; grounding 20 %, présence seule sans état), board F1 bas (0,57),
+   4-6× plus lent (~40 s/item), config critique (sampling + repetition_penalty + redressement
+   des scans ; greedy = boucles infinies).
 5. **Choix recommandé** : gateway `ai-thinking` + `temperature=0` pour la production OCR ;
-   bascule locale LightOnOCR uniquement si souveraineté des données ou documents manuscrits.
+   LightOnOCR en local si souveraineté des données, documents manuscrits, ou quand une sortie
+   reproductible (σ≈0 sur dactylos) est exigée (audit, traçabilité).
