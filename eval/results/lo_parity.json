@@ -1,0 +1,266 @@
+{
+  "grounding_probe": {
+    "mode": "grounding",
+    "accuracy": 0.2,
+    "correct": 4,
+    "total": 20,
+    "parsed": 4,
+    "unparsed": 16,
+    "per_image": [
+      {
+        "image": 1,
+        "checkboxes": {
+          "Défaut d'accès ou d'adressage": {
+            "expected": false,
+            "found": null
+          },
+          "Destinataire inconnu à l'addresse": {
+            "expected": true,
+            "found": null
+          },
+          "Pli refusé par le destinataire": {
+            "expected": false,
+            "found": null
+          },
+          "Pli avisé et non réclamé": {
+            "expected": false,
+            "found": null
+          }
+        }
+      },
+      {
+        "image": 2,
+        "checkboxes": {
+          "Défaut d'accès ou d'adressage": {
+            "expected": false,
+            "found": null
+          },
+          "Destinataire inconnu à l'addresse": {
+            "expected": true,
+            "found": null
+          },
+          "Pli refusé par le destinataire": {
+            "expected": false,
+            "found": null
+          },
+          "Pli avisé et non réclamé": {
+            "expected": false,
+            "found": null
+          }
+        }
+      },
+      {
+        "image": 3,
+        "checkboxes": {
+          "Défaut d'accès ou d'adressage": {
+            "expected": false,
+            "found": null
+          },
+          "Destinataire inconnu à l'addresse": {
+            "expected": false,
+            "found": null
+          },
+          "Pli refusé par le destinataire": {
+            "expected": false,
+            "found": null
+          },
+          "Pli avisé et non réclamé": {
+            "expected": true,
+            "found": null
+          }
+        }
+      },
+      {
+        "image": 4,
+        "checkboxes": {
+          "Défaut d'accès ou d'adressage": {
+            "expected": false,
+            "found": false
+          },
+          "Destinataire inconnu à l'addresse": {
+            "expected": true,
+            "found": true
+          },
+          "Pli refusé par le destinataire": {
+            "expected": false,
+            "found": false
+          },
+          "Pli avisé et non réclamé": {
+            "expected": false,
+            "found": false
+          }
+        }
+      },
+      {
+        "image": 5,
+        "checkboxes": {
+          "Défaut d'accès ou d'adressage": {
+            "expected": false,
+            "found": null
+          },
+          "Destinataire inconnu à l'addresse": {
+            "expected": true,
+            "found": null
+          },
+          "Pli refusé par le destinataire": {
+            "expected": false,
+            "found": null
+          },
+          "Pli avisé et non réclamé": {
+            "expected": false,
+            "found": null
+          }
+        }
+      }
+    ]
+  },
+  "variance_runs": [
+    "run1",
+    "run2",
+    "run3"
+  ],
+  "variance": {
+    "checked_box_accuracy": {
+      "label": "Cases à cocher — exactitude (transcription)",
+      "mean": 0.2333,
+      "pstdev": 0.0943,
+      "min": 0.1,
+      "max": 0.3,
+      "n": 3,
+      "per_run": {
+        "run1": 0.3,
+        "run2": 0.1,
+        "run3": 0.3
+      }
+    },
+    "form_recall": {
+      "label": "Form — rappel membres",
+      "mean": 0.7273,
+      "pstdev": 0.0,
+      "min": 0.7273,
+      "max": 0.7273,
+      "n": 3,
+      "per_run": {
+        "run1": 0.7273,
+        "run2": 0.7273,
+        "run3": 0.7273
+      }
+    },
+    "table_refs_recall": {
+      "label": "Table — rappel références",
+      "mean": 0.9,
+      "pstdev": 0.0,
+      "min": 0.9,
+      "max": 0.9,
+      "n": 3,
+      "per_run": {
+        "run1": 0.9,
+        "run2": 0.9,
+        "run3": 0.9
+      }
+    },
+    "table_amounts_recall": {
+      "label": "Table — rappel montants",
+      "mean": 1.0,
+      "pstdev": 0.0,
+      "min": 1.0,
+      "max": 1.0,
+      "n": 3,
+      "per_run": {
+        "run1": 1.0,
+        "run2": 1.0,
+        "run3": 1.0
+      }
+    },
+    "board_coverage": {
+      "label": "Board — couverture post-its",
+      "mean": 0.8699,
+      "pstdev": 0.0115,
+      "min": 0.8537,
+      "max": 0.878,
+      "n": 3,
+      "per_run": {
+        "run1": 0.878,
+        "run2": 0.8537,
+        "run3": 0.878
+      }
+    },
+    "board_token_f1": {
+      "label": "Board — F1 tokens",
+      "mean": 0.5682,
+      "pstdev": 0.0341,
+      "min": 0.5386,
+      "max": 0.6159,
+      "n": 3,
+      "per_run": {
+        "run1": 0.5501,
+        "run2": 0.5386,
+        "run3": 0.6159
+      }
+    },
+    "requete_mean_f1": {
+      "label": "Requête — F1 moyen",
+      "mean": 0.9862,
+      "pstdev": 0.0006,
+      "min": 0.9855,
+      "max": 0.9869,
+      "n": 3,
+      "per_run": {
+        "run1": 0.9869,
+        "run2": 0.9862,
+        "run3": 0.9855
+      }
+    },
+    "pdf_mean_f1": {
+      "label": "PDF natif — F1 moyen",
+      "mean": 0.8582,
+      "pstdev": 0.0006,
+      "min": 0.8578,
+      "max": 0.8591,
+      "n": 3,
+      "per_run": {
+        "run1": 0.8591,
+        "run2": 0.8578,
+        "run3": 0.8578
+      }
+    }
+  },
+  "per_run_raw": {
+    "run1": {
+      "checked_box_accuracy": 0.3,
+      "checked_box_correct": 6,
+      "checked_box_parsed": 6,
+      "form_recall": 0.7273,
+      "table_refs_recall": 0.9,
+      "table_amounts_recall": 1.0,
+      "board_coverage": 0.878,
+      "board_token_f1": 0.5501,
+      "requete_mean_f1": 0.9869,
+      "pdf_mean_f1": 0.8591
+    },
+    "run2": {
+      "checked_box_accuracy": 0.1,
+      "checked_box_correct": 2,
+      "checked_box_parsed": 2,
+      "form_recall": 0.7273,
+      "table_refs_recall": 0.9,
+      "table_amounts_recall": 1.0,
+      "board_coverage": 0.8537,
+      "board_token_f1": 0.5386,
+      "requete_mean_f1": 0.9862,
+      "pdf_mean_f1": 0.8578
+    },
+    "run3": {
+      "checked_box_accuracy": 0.3,
+      "checked_box_correct": 6,
+      "checked_box_parsed": 6,
+      "form_recall": 0.7273,
+      "table_refs_recall": 0.9,
+      "table_amounts_recall": 1.0,
+      "board_coverage": 0.878,
+      "board_token_f1": 0.6159,
+      "requete_mean_f1": 0.9855,
+      "pdf_mean_f1": 0.8578
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "category": "checked_box",
+  "stem": "3",
+  "source": "checked_box/3.png",
+  "mode": "transcription",
+  "run": 1,
+  "output_tokens": 294,
+  "gen_seconds": 17.95,
+  "model": "lightonai/LightOnOCR-3-4B",
+  "decoding": "sample t=0.2 top_p=0.9 repetition_penalty=1.1, thinking=False"
+}

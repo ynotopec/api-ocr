@@ -1,0 +1,8 @@
+{
+  "category": "checked_box",
+  "stem": "1",
+  "mode": "grounding",
+  "output_tokens": 955,
+  "gen_seconds": 83.07,
+  "model": "lightonai/LightOnOCR-3-4B"
+}

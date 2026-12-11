@@ -1,0 +1,79 @@
+[load] lightonai/LightOnOCR-3-4B ...
+[transformers] Skipping caching allocator warmup for cuda:0: could not query device memory (CUDA error: out of memory
+Search for `cudaErrorMemoryAllocation' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+)
+Loading weights:   0%|          | 0/723 [00:00<?, ?it/s]Loading weights:   0%|          | 1/723 [00:04<51:42,  4.30s/it]Loading weights:   1%|          | 6/723 [00:04<06:33,  1.82it/s]Loading weights:   1%|          | 9/723 [00:04<04:13,  2.82it/s]Loading weights:   2%|▏         | 11/723 [00:04<03:13,  3.68it/s]Loading weights:   2%|▏         | 13/723 [00:05<03:11,  3.71it/s]Loading weights:   2%|▏         | 15/723 [00:05<02:43,  4.32it/s]Loading weights:   3%|▎         | 22/723 [00:05<01:20,  8.66it/s]Loading weights:   3%|▎         | 24/723 [00:06<01:31,  7.60it/s]Loading weights:   4%|▎         | 26/723 [00:06<01:20,  8.70it/s]Loading weights:   4%|▍         | 28/723 [00:07<01:53,  6.12it/s]Loading weights:   4%|▍         | 32/723 [00:07<01:35,  7.23it/s]Loading weights:   5%|▌         | 37/723 [00:07<01:07, 10.18it/s]Loading weights:   5%|▌         | 39/723 [00:08<01:43,  6.62it/s]Loading weights:   6%|▌         | 41/723 [00:09<02:06,  5.38it/s]Loading weights:   6%|▌         | 45/723 [00:09<01:35,  7.12it/s]Loading weights:   7%|▋         | 47/723 [00:10<02:15,  4.98it/s]Loading weights:   7%|▋         | 51/723 [00:10<01:33,  7.21it/s]Loading weights:   7%|▋         | 53/723 [00:10<01:37,  6.87it/s]Loading weights:   8%|▊         | 61/723 [00:11<01:06, 10.02it/s]Loading weights:   9%|▊         | 63/723 [00:11<01:03, 10.44it/s]Loading weights:   9%|▉         | 65/723 [00:11<01:26,  7.63it/s]Loading weights:   9%|▉         | 67/723 [00:12<01:45,  6.22it/s]Loading weights:  10%|▉         | 71/723 [00:12<01:20,  8.07it/s]Loading weights:  11%|█▏        | 82/723 [00:12<00:35, 18.10it/s]Loading weights:  12%|█▏        | 88/723 [00:13<00:35, 17.68it/s]Loading weights:  13%|█▎        | 92/723 [00:13<00:31, 20.12it/s]Loading weights:  13%|█▎        | 96/723 [00:14<01:08,  9.10it/s]Loading weights:  14%|█▎        | 99/723 [00:15<01:47,  5.79it/s]Loading weights:  14%|█▍        | 101/723 [00:15<01:44,  5.96it/s]Loading weights:  14%|█▍        | 103/723 [00:16<01:32,  6.67it/s]Loading weights:  15%|█▍        | 106/723 [00:16<01:19,  7.79it/s]Loading weights:  15%|█▌        | 112/723 [00:16<01:03,  9.64it/s]Loading weights:  16%|█▌        | 117/723 [00:16<00:45, 13.28it/s]Loading weights:  17%|█▋        | 120/723 [00:17<01:10,  8.49it/s]Loading weights:  17%|█▋        | 124/723 [00:17<00:59, 10.03it/s]Loading weights:  18%|█▊        | 129/723 [00:17<00:43, 13.76it/s]Loading weights:  18%|█▊        | 132/723 [00:18<01:17,  7.62it/s]Loading weights:  19%|█▊        | 134/723 [00:19<01:51,  5.30it/s]Loading weights:  19%|█▉        | 140/723 [00:20<01:16,  7.59it/s]Loading weights:  20%|██        | 145/723 [00:21<01:24,  6.81it/s]Loading weights:  20%|██        | 147/723 [00:23<02:57,  3.24it/s]Loading weights:  21%|██        | 151/723 [00:23<02:15,  4.24it/s]Loading weights:  21%|██        | 152/723 [00:23<02:15,  4.20it/s]Loading weights:  22%|██▏       | 156/723 [00:24<01:32,  6.11it/s]Loading weights:  22%|██▏       | 159/723 [00:24<01:18,  7.20it/s]Loading weights:  23%|██▎       | 166/723 [00:24<00:54, 10.28it/s]Loading weights:  24%|██▎       | 170/723 [00:24<00:42, 12.88it/s]Loading weights:  24%|██▍       | 173/723 [00:26<01:49,  5.03it/s]Loading weights:  25%|██▌       | 181/723 [00:26<01:07,  8.06it/s]Loading weights:  25%|██▌       | 183/723 [00:27<01:27,  6.19it/s]Loading weights:  26%|██▌       | 186/723 [00:28<02:02,  4.39it/s]Loading weights:  27%|██▋       | 194/723 [00:29<01:16,  6.95it/s]Loading weights:  27%|██▋       | 198/723 [00:29<01:08,  7.67it/s]Loading weights:  28%|██▊       | 200/723 [00:30<01:38,  5.29it/s]Loading weights:  28%|██▊       | 204/723 [00:31<01:26,  5.99it/s]Loading weights:  28%|██▊       | 205/723 [00:31<01:44,  4.94it/s]Loading weights:  28%|██▊       | 206/723 [00:32<01:51,  4.66it/s]Loading weights:  29%|██▉       | 210/723 [00:32<01:12,  7.12it/s]Loading weights:  29%|██▉       | 212/723 [00:32<01:20,  6.36it/s]Loading weights:  30%|███       | 219/723 [00:32<00:41, 12.15it/s]Loading weights:  31%|███       | 222/723 [00:33<00:49, 10.10it/s]Loading weights:  31%|███       | 224/723 [00:34<01:27,  5.71it/s]Loading weights:  32%|███▏      | 230/723 [00:34<01:00,  8.17it/s]Loading weights:  33%|███▎      | 237/723 [00:34<00:37, 13.00it/s]Loading weights:  33%|███▎      | 240/723 [00:35<00:55,  8.66it/s]Loading weights:  34%|███▍      | 248/723 [00:35<00:43, 10.82it/s]Loading weights:  35%|███▍      | 250/723 [00:36<00:45, 10.34it/s]Loading weights:  35%|███▍      | 252/723 [00:37<01:12,  6.53it/s]Loading weights:  35%|███▌      | 254/723 [00:38<02:11,  3.55it/s]Loading weights:  36%|███▌      | 257/723 [00:39<02:21,  3.29it/s]Loading weights:  36%|███▌      | 258/723 [00:40<02:55,  2.66it/s]Loading weights:  36%|███▌      | 259/723 [00:40<02:46,  2.78it/s]Loading weights:  36%|███▋      | 263/723 [00:41<01:44,  4.42it/s]Loading weights:  37%|███▋      | 264/723 [00:41<02:01,  3.77it/s]Loading weights:  37%|███▋      | 271/723 [00:42<00:59,  7.57it/s]Loading weights:  38%|███▊      | 274/723 [00:42<00:56,  8.02it/s]Loading weights:  38%|███▊      | 277/723 [00:42<01:05,  6.79it/s]Loading weights:  38%|███▊      | 278/723 [00:43<01:30,  4.91it/s]Loading weights:  39%|███▊      | 279/723 [00:44<01:46,  4.15it/s]Loading weights:  39%|███▉      | 283/723 [00:44<01:15,  5.86it/s]Loading weights:  40%|███▉      | 288/723 [00:45<01:11,  6.06it/s]Loading weights:  40%|████      | 292/723 [00:46<01:30,  4.77it/s]Loading weights:  42%|████▏     | 301/723 [00:47<01:05,  6.41it/s]Loading weights:  42%|████▏     | 302/723 [00:47<01:11,  5.88it/s]Loading weights:  42%|████▏     | 304/723 [00:47<01:03,  6.58it/s]Loading weights:  42%|████▏     | 305/723 [00:48<01:20,  5.18it/s]Loading weights:  42%|████▏     | 306/723 [00:48<01:41,  4.12it/s]Loading weights:  43%|████▎     | 310/723 [00:49<01:36,  4.26it/s]Loading weights:  43%|████▎     | 311/723 [00:50<02:14,  3.06it/s]Loading weights:  43%|████▎     | 312/723 [00:51<02:23,  2.87it/s]Loading weights:  44%|████▎     | 316/723 [00:51<01:39,  4.09it/s]Loading weights:  45%|████▍     | 325/723 [00:51<00:45,  8.69it/s]Loading weights:  45%|████▌     | 327/723 [00:52<00:41,  9.48it/s]Loading weights:  46%|████▌     | 329/723 [00:52<00:47,  8.23it/s]Loading weights:  46%|████▌     | 331/723 [00:53<01:02,  6.24it/s]Loading weights:  47%|████▋     | 340/723 [00:53<00:34, 10.99it/s]Loading weights:  47%|████▋     | 343/723 [00:53<00:30, 12.53it/s]Loading weights:  48%|████▊     | 345/723 [00:54<00:52,  7.25it/s]Loading weights:  48%|████▊     | 347/723 [00:54<00:57,  6.57it/s]Loading weights:  49%|████▉     | 354/723 [00:55<00:44,  8.38it/s]Loading weights:  49%|████▉     | 356/723 [00:55<00:41,  8.83it/s]Loading weights:  50%|████▉     | 358/723 [00:56<00:49,  7.42it/s]Loading weights:  50%|████▉     | 359/723 [00:56<01:09,  5.26it/s]Loading weights:  50%|█████     | 363/723 [00:58<01:34,  3.81it/s]Loading weights:  50%|█████     | 364/723 [00:58<01:57,  3.05it/s]Loading weights:  51%|█████     | 369/723 [00:59<01:23,  4.24it/s]Loading weights:  52%|█████▏    | 377/723 [00:59<00:44,  7.72it/s]Loading weights:  53%|█████▎    | 380/723 [01:00<00:46,  7.35it/s]Loading weights:  53%|█████▎    | 382/723 [01:00<00:46,  7.41it/s]Loading weights:  53%|█████▎    | 384/723 [01:01<00:56,  6.05it/s]Loading weights:  53%|█████▎    | 385/723 [01:01<01:01,  5.50it/s]Loading weights:  54%|█████▍    | 392/723 [01:01<00:36,  9.07it/s]Loading weights:  55%|█████▍    | 396/723 [01:02<00:45,  7.13it/s]Loading weights:  55%|█████▍    | 397/723 [01:03<01:11,  4.59it/s]Loading weights:  55%|█████▌    | 398/723 [01:05<02:17,  2.36it/s]Loading weights:  56%|█████▌    | 405/723 [01:05<01:13,  4.31it/s]Loading weights:  56%|█████▋    | 408/723 [01:06<00:57,  5.48it/s]Loading weights:  57%|█████▋    | 410/723 [01:06<01:00,  5.17it/s]Loading weights:  57%|█████▋    | 412/723 [01:08<02:07,  2.44it/s]Loading weights:  57%|█████▋    | 413/723 [01:09<02:15,  2.29it/s]Loading weights:  58%|█████▊    | 416/723 [01:10<01:56,  2.64it/s]Loading weights:  58%|█████▊    | 417/723 [01:11<02:12,  2.32it/s]Loading weights:  58%|█████▊    | 422/723 [01:11<01:13,  4.11it/s]Loading weights:  59%|█████▊    | 424/723 [01:12<01:19,  3.76it/s]Loading weights:  59%|█████▉    | 428/723 [01:12<00:52,  5.65it/s]Loading weights:  60%|██████    | 434/723 [01:12<00:32,  8.95it/s]Loading weights:  61%|██████    | 441/723 [01:12<00:22, 12.75it/s]Loading weights:  63%|██████▎   | 452/723 [01:12<00:12, 22.29it/s]Loading weights:  63%|██████▎   | 457/723 [01:12<00:10, 25.46it/s]Loading weights:  64%|██████▍   | 465/723 [01:13<00:08, 31.41it/s]Loading weights:  65%|██████▌   | 470/723 [01:13<00:09, 26.70it/s]Loading weights:  66%|██████▋   | 480/723 [01:13<00:07, 33.59it/s]Loading weights:  67%|██████▋   | 487/723 [01:13<00:06, 34.39it/s]Loading weights:  69%|██████▉   | 500/723 [01:13<00:04, 49.67it/s]Loading weights:  71%|███████▏  | 516/723 [01:13<00:03, 64.61it/s]Loading weights:  73%|███████▎  | 528/723 [01:14<00:02, 75.56it/s]Loading weights:  74%|███████▍  | 537/723 [01:14<00:02, 67.67it/s]Loading weights:  77%|███████▋  | 554/723 [01:14<00:01, 84.74it/s]Loading weights:  78%|███████▊  | 566/723 [01:14<00:01, 83.72it/s]Loading weights:  80%|███████▉  | 576/723 [01:14<00:01, 85.62it/s]Loading weights:  81%|████████  | 587/723 [01:14<00:01, 87.04it/s]Loading weights:  83%|████████▎ | 599/723 [01:14<00:01, 94.82it/s]Loading weights:  84%|████████▍ | 609/723 [01:14<00:01, 88.88it/s]Loading weights:  87%|████████▋ | 626/723 [01:15<00:00, 97.30it/s]Loading weights:  88%|████████▊ | 636/723 [01:15<00:00, 97.03it/s]Loading weights:  89%|████████▉ | 646/723 [01:15<00:00, 82.72it/s]Loading weights:  91%|█████████ | 656/723 [01:15<00:00, 78.12it/s]Loading weights:  93%|█████████▎| 672/723 [01:15<00:00, 88.31it/s]Loading weights:  94%|█████████▍| 682/723 [01:15<00:00, 88.87it/s]Loading weights:  96%|█████████▌| 692/723 [01:16<00:00, 71.71it/s]Loading weights:  97%|█████████▋| 701/723 [01:16<00:00, 67.36it/s]Loading weights:  99%|█████████▉| 714/723 [01:16<00:00, 59.71it/s]Loading weights: 100%|█████████▉| 721/723 [01:16<00:00, 59.28it/s]Loading weights: 100%|██████████| 723/723 [01:16<00:00,  9.44it/s]
+[load] done in 80.4s device=cuda:0
+
+[probe] cases ciblées — mode grounding (5 images)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[probe] image 1: 955 tok in 83.1s
+[probe] image 2: 147 tok in 9.2s
+[probe] image 3: 663 tok in 39.7s
+[probe] image 4: 1138 tok in 67.4s
+[probe] image 5: 809 tok in 73.7s
+
+[run 1/3] début
+[run 1] table/tableau: 2540 tok in 209.8s
+[run 1] form/W431000181-LDC-4: 523 tok in 61.7s
+[run 1] form/W442007385-LDC-1: 270 tok in 27.7s
+[run 1] checked_box/1: 389 tok in 23.4s
+[run 1] checked_box/2: 198 tok in 12.2s
+[run 1] checked_box/3: 294 tok in 18.0s
+[run 1] checked_box/4: 4096 tok in 390.8s
+[run 1] checked_box/5: 281 tok in 17.1s
+[run 1] layout_analysis/1: 582 tok in 34.6s
+[run 1] layout_analysis/2: 519 tok in 30.9s
+[run 1] layout_analysis/3: 924 tok in 54.5s
+[run 1] layout_analysis/4: 878 tok in 51.9s
+[run 1] board/PaperBoard: 506 tok in 31.7s
+[run 1] layout_analysis_pdf/pdf_p01: 135 tok in 10.2s
+[run 1] layout_analysis_pdf/pdf_p13: 916 tok in 56.8s
+[run 1] layout_analysis_pdf/pdf_p25: 59 tok in 5.2s
+[run 1] terminé en 1039s
+
+[run 2/3] début
+[run 2] table/tableau: 2056 tok in 134.0s
+[run 2] form/W431000181-LDC-4: 533 tok in 45.2s
+[run 2] form/W442007385-LDC-1: 260 tok in 30.3s
+[run 2] checked_box/1: 369 tok in 44.2s
+[run 2] checked_box/2: 198 tok in 20.8s
+[run 2] checked_box/3: 306 tok in 37.6s
+[run 2] checked_box/4: 470 tok in 54.2s
+[run 2] checked_box/5: 296 tok in 36.7s
+[run 2] layout_analysis/1: 580 tok in 64.8s
+[run 2] layout_analysis/2: 519 tok in 61.9s
+[run 2] layout_analysis/3: 924 tok in 109.1s
+[run 2] layout_analysis/4: 878 tok in 104.8s
+[run 2] board/PaperBoard: 491 tok in 59.8s
+[run 2] layout_analysis_pdf/pdf_p01: 135 tok in 19.7s
+[run 2] layout_analysis_pdf/pdf_p13: 915 tok in 112.4s
+[run 2] layout_analysis_pdf/pdf_p25: 51 tok in 9.1s
+[run 2] terminé en 951s
+
+[run 3/3] début
+[run 3] table/tableau: 2540 tok in 312.6s
+[run 3] form/W431000181-LDC-4: 394 tok in 48.2s
+[run 3] form/W442007385-LDC-1: 264 tok in 31.8s
+[run 3] checked_box/1: 346 tok in 43.3s
+[run 3] checked_box/2: 204 tok in 26.2s
+[run 3] checked_box/3: 569 tok in 70.3s
+[run 3] checked_box/4: 477 tok in 59.2s
+[run 3] checked_box/5: 326 tok in 40.8s
+[run 3] layout_analysis/1: 581 tok in 71.1s
+[run 3] layout_analysis/2: 518 tok in 63.8s
+[run 3] layout_analysis/3: 924 tok in 108.6s
+[run 3] layout_analysis/4: 878 tok in 87.5s
+[run 3] board/PaperBoard: 489 tok in 57.0s
+[run 3] layout_analysis_pdf/pdf_p01: 135 tok in 17.5s
+[run 3] layout_analysis_pdf/pdf_p13: 915 tok in 110.4s
+[run 3] layout_analysis_pdf/pdf_p25: 59 tok in 10.2s
+[run 3] terminé en 1167s
+
+[all] parité LightOnOCR terminée

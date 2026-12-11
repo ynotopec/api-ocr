@@ -1,0 +1,11 @@
+{
+  "category": "form",
+  "stem": "W442007385-LDC-1",
+  "source": "form/W442007385-LDC-1.png",
+  "mode": "transcription",
+  "run": 1,
+  "output_tokens": 270,
+  "gen_seconds": 27.67,
+  "model": "lightonai/LightOnOCR-3-4B",
+  "decoding": "sample t=0.2 top_p=0.9 repetition_penalty=1.1, thinking=False"
+}

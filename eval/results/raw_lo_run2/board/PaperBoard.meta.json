@@ -1,0 +1,11 @@
+{
+  "category": "board",
+  "stem": "PaperBoard",
+  "source": "board/PaperBoard.jpg",
+  "mode": "transcription",
+  "run": 2,
+  "output_tokens": 491,
+  "gen_seconds": 59.77,
+  "model": "lightonai/LightOnOCR-3-4B",
+  "decoding": "sample t=0.2 top_p=0.9 repetition_penalty=1.1, thinking=False"
+}
