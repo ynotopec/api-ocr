@@ -1,0 +1,10 @@
+{
+  "category": "checked_box",
+  "stem": "1",
+  "source": "checked_box/1.png",
+  "mode": "docling_pipeline_markdown",
+  "run": 1,
+  "chars": 217,
+  "seconds": 3.53,
+  "model": "docling 2.159.1 (RT-DETR layout + TableFormer + EasyOCR fr/en)"
+}

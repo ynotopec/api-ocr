@@ -1,0 +1,9 @@
+{
+  "category": "layout_analysis_pdf",
+  "stem": "pdf_p13",
+  "run": 1,
+  "mode": "docling_native_pdf_page_range",
+  "chars": 3772,
+  "seconds": 0.23,
+  "model": "docling 2.159.1 (RT-DETR layout + TableFormer + EasyOCR fr/en)"
+}

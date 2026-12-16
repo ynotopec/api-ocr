@@ -1,0 +1,10 @@
+{
+  "category": "form",
+  "stem": "W431000181-LDC-4",
+  "source": "form/W431000181-LDC-4.png",
+  "mode": "docling_pipeline_markdown",
+  "run": 2,
+  "chars": 702,
+  "seconds": 0.5,
+  "model": "docling 2.159.1 (RT-DETR layout + TableFormer + EasyOCR fr/en)"
+}

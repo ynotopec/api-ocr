@@ -1,0 +1,10 @@
+{
+  "category": "table",
+  "stem": "tableau",
+  "source": "table/tableau.png",
+  "mode": "docling_pipeline_markdown",
+  "run": 3,
+  "chars": 1535,
+  "seconds": 5.08,
+  "model": "docling 2.159.1 (RT-DETR layout + TableFormer + EasyOCR fr/en)"
+}

@@ -1,0 +1,10 @@
+{
+  "category": "layout_analysis",
+  "stem": "3",
+  "source": "layout_analysis/requete/3.png",
+  "mode": "docling_pipeline_markdown",
+  "run": 2,
+  "chars": 3154,
+  "seconds": 1.59,
+  "model": "docling 2.159.1 (RT-DETR layout + TableFormer + EasyOCR fr/en)"
+}
