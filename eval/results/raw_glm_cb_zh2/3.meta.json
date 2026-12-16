@@ -1,0 +1,9 @@
+{
+  "category": "checked_box",
+  "stem": "3",
+  "mode": "json_extraction_zh2",
+  "prompt": "请按下列JSON格式输出图中信息。对于每个勾选框（case à cocher），如果已勾选（contient X ou croix）填 true，未勾选（vide）填 false。只填 true 或 false，不要填其他内容:\n{\n  \"Défaut d'accès ou d'adressage\": \"\",\n  \"Destinataire inconnu à l'addresse\": \"\",\n  \"Pli refusé par le destinataire\": \"\",\n  \"Pli avisé et non réclamé\": \"\"\n}",
+  "output_tokens": 2206,
+  "gen_seconds": 1.28,
+  "model": "zai-org/GLM-OCR"
+}

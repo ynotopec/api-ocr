@@ -1,0 +1,11 @@
+{
+  "category": "checked_box",
+  "stem": "2",
+  "source": "checked_box/2.png",
+  "mode": "parsing",
+  "run": 2,
+  "output_tokens": 2150,
+  "gen_seconds": 2.54,
+  "model": "zai-org/GLM-OCR",
+  "decoding": "greedy (do_sample=False), max_new_tokens=4096"
+}

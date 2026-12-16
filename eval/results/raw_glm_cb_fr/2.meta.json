@@ -1,0 +1,9 @@
+{
+  "category": "checked_box",
+  "stem": "2",
+  "mode": "json_extraction_fr",
+  "prompt": "Pour chaque case à cocher de l'image, indique son état en JSON (true si la case est cochée, false sinon) :\n{\n  \"Défaut d'accès ou d'adressage\": \"\",\n  \"Destinataire inconnu à l'addresse\": \"\",\n  \"Pli refusé par le destinataire\": \"\",\n  \"Pli avisé et non réclamé\": \"\"\n}",
+  "output_tokens": 2127,
+  "gen_seconds": 1.29,
+  "model": "zai-org/GLM-OCR"
+}

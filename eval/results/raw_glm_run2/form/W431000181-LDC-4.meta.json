@@ -1,0 +1,11 @@
+{
+  "category": "form",
+  "stem": "W431000181-LDC-4",
+  "source": "form/W431000181-LDC-4.png",
+  "mode": "parsing",
+  "run": 2,
+  "output_tokens": 917,
+  "gen_seconds": 3.54,
+  "model": "zai-org/GLM-OCR",
+  "decoding": "greedy (do_sample=False), max_new_tokens=4096"
+}

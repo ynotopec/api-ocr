@@ -1,0 +1,637 @@
+{
+  "probes": {
+    "zh": {
+      "variant": "zh",
+      "accuracy": 0.0,
+      "correct": 0,
+      "total": 20,
+      "parsed": 0,
+      "unparsed": 20,
+      "json_parsed_images": 5,
+      "per_image": [
+        {
+          "image": 1,
+          "json_parsed": true,
+          "checkboxes": {
+            "Défaut d'accès ou d'adressage": {
+              "expected": false,
+              "found": null
+            },
+            "Destinataire inconnu à l'addresse": {
+              "expected": true,
+              "found": null
+            },
+            "Pli refusé par le destinataire": {
+              "expected": false,
+              "found": null
+            },
+            "Pli avisé et non réclamé": {
+              "expected": false,
+              "found": null
+            }
+          }
+        },
+        {
+          "image": 2,
+          "json_parsed": true,
+          "checkboxes": {
+            "Défaut d'accès ou d'adressage": {
+              "expected": false,
+              "found": null
+            },
+            "Destinataire inconnu à l'addresse": {
+              "expected": true,
+              "found": null
+            },
+            "Pli refusé par le destinataire": {
+              "expected": false,
+              "found": null
+            },
+            "Pli avisé et non réclamé": {
+              "expected": false,
+              "found": null
+            }
+          }
+        },
+        {
+          "image": 3,
+          "json_parsed": true,
+          "checkboxes": {
+            "Défaut d'accès ou d'adressage": {
+              "expected": false,
+              "found": null
+            },
+            "Destinataire inconnu à l'addresse": {
+              "expected": false,
+              "found": null
+            },
+            "Pli refusé par le destinataire": {
+              "expected": false,
+              "found": null
+            },
+            "Pli avisé et non réclamé": {
+              "expected": true,
+              "found": null
+            }
+          }
+        },
+        {
+          "image": 4,
+          "json_parsed": true,
+          "checkboxes": {
+            "Défaut d'accès ou d'adressage": {
+              "expected": false,
+              "found": null
+            },
+            "Destinataire inconnu à l'addresse": {
+              "expected": true,
+              "found": null
+            },
+            "Pli refusé par le destinataire": {
+              "expected": false,
+              "found": null
+            },
+            "Pli avisé et non réclamé": {
+              "expected": false,
+              "found": null
+            }
+          }
+        },
+        {
+          "image": 5,
+          "json_parsed": true,
+          "checkboxes": {
+            "Défaut d'accès ou d'adressage": {
+              "expected": false,
+              "found": null
+            },
+            "Destinataire inconnu à l'addresse": {
+              "expected": true,
+              "found": null
+            },
+            "Pli refusé par le destinataire": {
+              "expected": false,
+              "found": null
+            },
+            "Pli avisé et non réclamé": {
+              "expected": false,
+              "found": null
+            }
+          }
+        }
+      ]
+    },
+    "fr": {
+      "variant": "fr",
+      "accuracy": 0.15,
+      "correct": 3,
+      "total": 20,
+      "parsed": 4,
+      "unparsed": 16,
+      "json_parsed_images": 5,
+      "per_image": [
+        {
+          "image": 1,
+          "json_parsed": true,
+          "checkboxes": {
+            "Défaut d'accès ou d'adressage": {
+              "expected": false,
+              "found": null
+            },
+            "Destinataire inconnu à l'addresse": {
+              "expected": true,
+              "found": null
+            },
+            "Pli refusé par le destinataire": {
+              "expected": false,
+              "found": null
+            },
+            "Pli avisé et non réclamé": {
+              "expected": false,
+              "found": null
+            }
+          }
+        },
+        {
+          "image": 2,
+          "json_parsed": true,
+          "checkboxes": {
+            "Défaut d'accès ou d'adressage": {
+              "expected": false,
+              "found": false
+            },
+            "Destinataire inconnu à l'addresse": {
+              "expected": true,
+              "found": false
+            },
+            "Pli refusé par le destinataire": {
+              "expected": false,
+              "found": false
+            },
+            "Pli avisé et non réclamé": {
+              "expected": false,
+              "found": false
+            }
+          }
+        },
+        {
+          "image": 3,
+          "json_parsed": true,
+          "checkboxes": {
+            "Défaut d'accès ou d'adressage": {
+              "expected": false,
+              "found": null
+            },
+            "Destinataire inconnu à l'addresse": {
+              "expected": false,
+              "found": null
+            },
+            "Pli refusé par le destinataire": {
+              "expected": false,
+              "found": null
+            },
+            "Pli avisé et non réclamé": {
+              "expected": true,
+              "found": null
+            }
+          }
+        },
+        {
+          "image": 4,
+          "json_parsed": true,
+          "checkboxes": {
+            "Défaut d'accès ou d'adressage": {
+              "expected": false,
+              "found": null
+            },
+            "Destinataire inconnu à l'addresse": {
+              "expected": true,
+              "found": null
+            },
+            "Pli refusé par le destinataire": {
+              "expected": false,
+              "found": null
+            },
+            "Pli avisé et non réclamé": {
+              "expected": false,
+              "found": null
+            }
+          }
+        },
+        {
+          "image": 5,
+          "json_parsed": true,
+          "checkboxes": {
+            "Défaut d'accès ou d'adressage": {
+              "expected": false,
+              "found": null
+            },
+            "Destinataire inconnu à l'addresse": {
+              "expected": true,
+              "found": null
+            },
+            "Pli refusé par le destinataire": {
+              "expected": false,
+              "found": null
+            },
+            "Pli avisé et non réclamé": {
+              "expected": false,
+              "found": null
+            }
+          }
+        }
+      ]
+    },
+    "zh2": {
+      "variant": "zh2",
+      "accuracy": 0.3,
+      "correct": 6,
+      "total": 20,
+      "parsed": 8,
+      "unparsed": 12,
+      "json_parsed_images": 5,
+      "per_image": [
+        {
+          "image": 1,
+          "json_parsed": true,
+          "checkboxes": {
+            "Défaut d'accès ou d'adressage": {
+              "expected": false,
+              "found": null
+            },
+            "Destinataire inconnu à l'addresse": {
+              "expected": true,
+              "found": null
+            },
+            "Pli refusé par le destinataire": {
+              "expected": false,
+              "found": null
+            },
+            "Pli avisé et non réclamé": {
+              "expected": false,
+              "found": null
+            }
+          }
+        },
+        {
+          "image": 2,
+          "json_parsed": true,
+          "checkboxes": {
+            "Défaut d'accès ou d'adressage": {
+              "expected": false,
+              "found": false
+            },
+            "Destinataire inconnu à l'addresse": {
+              "expected": true,
+              "found": false
+            },
+            "Pli refusé par le destinataire": {
+              "expected": false,
+              "found": false
+            },
+            "Pli avisé et non réclamé": {
+              "expected": false,
+              "found": false
+            }
+          }
+        },
+        {
+          "image": 3,
+          "json_parsed": true,
+          "checkboxes": {
+            "Défaut d'accès ou d'adressage": {
+              "expected": false,
+              "found": null
+            },
+            "Destinataire inconnu à l'addresse": {
+              "expected": false,
+              "found": null
+            },
+            "Pli refusé par le destinataire": {
+              "expected": false,
+              "found": null
+            },
+            "Pli avisé et non réclamé": {
+              "expected": true,
+              "found": null
+            }
+          }
+        },
+        {
+          "image": 4,
+          "json_parsed": true,
+          "checkboxes": {
+            "Défaut d'accès ou d'adressage": {
+              "expected": false,
+              "found": null
+            },
+            "Destinataire inconnu à l'addresse": {
+              "expected": true,
+              "found": null
+            },
+            "Pli refusé par le destinataire": {
+              "expected": false,
+              "found": null
+            },
+            "Pli avisé et non réclamé": {
+              "expected": false,
+              "found": null
+            }
+          }
+        },
+        {
+          "image": 5,
+          "json_parsed": true,
+          "checkboxes": {
+            "Défaut d'accès ou d'adressage": {
+              "expected": false,
+              "found": false
+            },
+            "Destinataire inconnu à l'addresse": {
+              "expected": true,
+              "found": false
+            },
+            "Pli refusé par le destinataire": {
+              "expected": false,
+              "found": false
+            },
+            "Pli avisé et non réclamé": {
+              "expected": false,
+              "found": false
+            }
+          }
+        }
+      ]
+    },
+    "fr2": {
+      "variant": "fr2",
+      "accuracy": 0.0,
+      "correct": 0,
+      "total": 20,
+      "parsed": 0,
+      "unparsed": 20,
+      "json_parsed_images": 5,
+      "per_image": [
+        {
+          "image": 1,
+          "json_parsed": true,
+          "checkboxes": {
+            "Défaut d'accès ou d'adressage": {
+              "expected": false,
+              "found": null
+            },
+            "Destinataire inconnu à l'addresse": {
+              "expected": true,
+              "found": null
+            },
+            "Pli refusé par le destinataire": {
+              "expected": false,
+              "found": null
+            },
+            "Pli avisé et non réclamé": {
+              "expected": false,
+              "found": null
+            }
+          }
+        },
+        {
+          "image": 2,
+          "json_parsed": true,
+          "checkboxes": {
+            "Défaut d'accès ou d'adressage": {
+              "expected": false,
+              "found": null
+            },
+            "Destinataire inconnu à l'addresse": {
+              "expected": true,
+              "found": null
+            },
+            "Pli refusé par le destinataire": {
+              "expected": false,
+              "found": null
+            },
+            "Pli avisé et non réclamé": {
+              "expected": false,
+              "found": null
+            }
+          }
+        },
+        {
+          "image": 3,
+          "json_parsed": true,
+          "checkboxes": {
+            "Défaut d'accès ou d'adressage": {
+              "expected": false,
+              "found": null
+            },
+            "Destinataire inconnu à l'addresse": {
+              "expected": false,
+              "found": null
+            },
+            "Pli refusé par le destinataire": {
+              "expected": false,
+              "found": null
+            },
+            "Pli avisé et non réclamé": {
+              "expected": true,
+              "found": null
+            }
+          }
+        },
+        {
+          "image": 4,
+          "json_parsed": true,
+          "checkboxes": {
+            "Défaut d'accès ou d'adressage": {
+              "expected": false,
+              "found": null
+            },
+            "Destinataire inconnu à l'addresse": {
+              "expected": true,
+              "found": null
+            },
+            "Pli refusé par le destinataire": {
+              "expected": false,
+              "found": null
+            },
+            "Pli avisé et non réclamé": {
+              "expected": false,
+              "found": null
+            }
+          }
+        },
+        {
+          "image": 5,
+          "json_parsed": true,
+          "checkboxes": {
+            "Défaut d'accès ou d'adressage": {
+              "expected": false,
+              "found": null
+            },
+            "Destinataire inconnu à l'addresse": {
+              "expected": true,
+              "found": null
+            },
+            "Pli refusé par le destinataire": {
+              "expected": false,
+              "found": null
+            },
+            "Pli avisé et non réclamé": {
+              "expected": false,
+              "found": null
+            }
+          }
+        }
+      ]
+    }
+  },
+  "variance_runs": [
+    "run1",
+    "run2",
+    "run3"
+  ],
+  "variance": {
+    "checked_box_accuracy": {
+      "label": "Cases — exactitude (parsing)",
+      "mean": 0.0,
+      "pstdev": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "n": 3,
+      "per_run": {
+        "run1": 0.0,
+        "run2": 0.0,
+        "run3": 0.0
+      }
+    },
+    "form_recall": {
+      "label": "Form — rappel membres",
+      "mean": 0.7273,
+      "pstdev": 0.0,
+      "min": 0.7273,
+      "max": 0.7273,
+      "n": 3,
+      "per_run": {
+        "run1": 0.7273,
+        "run2": 0.7273,
+        "run3": 0.7273
+      }
+    },
+    "table_refs_recall": {
+      "label": "Table — rappel références",
+      "mean": 1.0,
+      "pstdev": 0.0,
+      "min": 1.0,
+      "max": 1.0,
+      "n": 3,
+      "per_run": {
+        "run1": 1.0,
+        "run2": 1.0,
+        "run3": 1.0
+      }
+    },
+    "table_amounts_recall": {
+      "label": "Table — rappel montants",
+      "mean": 1.0,
+      "pstdev": 0.0,
+      "min": 1.0,
+      "max": 1.0,
+      "n": 3,
+      "per_run": {
+        "run1": 1.0,
+        "run2": 1.0,
+        "run3": 1.0
+      }
+    },
+    "board_coverage": {
+      "label": "Board — couverture post-its",
+      "mean": 0.5366,
+      "pstdev": 0.0,
+      "min": 0.5366,
+      "max": 0.5366,
+      "n": 3,
+      "per_run": {
+        "run1": 0.5366,
+        "run2": 0.5366,
+        "run3": 0.5366
+      }
+    },
+    "board_token_f1": {
+      "label": "Board — F1 tokens",
+      "mean": 0.4396,
+      "pstdev": 0.0,
+      "min": 0.4396,
+      "max": 0.4396,
+      "n": 3,
+      "per_run": {
+        "run1": 0.4396,
+        "run2": 0.4396,
+        "run3": 0.4396
+      }
+    },
+    "requete_mean_f1": {
+      "label": "Requête — F1 moyen",
+      "mean": 0.9942,
+      "pstdev": 0.0,
+      "min": 0.9942,
+      "max": 0.9942,
+      "n": 3,
+      "per_run": {
+        "run1": 0.9942,
+        "run2": 0.9942,
+        "run3": 0.9942
+      }
+    },
+    "pdf_mean_f1": {
+      "label": "PDF natif — F1 moyen",
+      "mean": 0.5959,
+      "pstdev": 0.0,
+      "min": 0.5959,
+      "max": 0.5959,
+      "n": 3,
+      "per_run": {
+        "run1": 0.5959,
+        "run2": 0.5959,
+        "run3": 0.5959
+      }
+    }
+  },
+  "per_run_raw": {
+    "run1": {
+      "checked_box_accuracy": 0.0,
+      "checked_box_correct": 0,
+      "checked_box_parsed": 0,
+      "form_recall": 0.7273,
+      "table_refs_recall": 1.0,
+      "table_amounts_recall": 1.0,
+      "board_coverage": 0.5366,
+      "board_token_f1": 0.4396,
+      "requete_mean_f1": 0.9942,
+      "pdf_mean_f1": 0.5959
+    },
+    "run2": {
+      "checked_box_accuracy": 0.0,
+      "checked_box_correct": 0,
+      "checked_box_parsed": 0,
+      "form_recall": 0.7273,
+      "table_refs_recall": 1.0,
+      "table_amounts_recall": 1.0,
+      "board_coverage": 0.5366,
+      "board_token_f1": 0.4396,
+      "requete_mean_f1": 0.9942,
+      "pdf_mean_f1": 0.5959
+    },
+    "run3": {
+      "checked_box_accuracy": 0.0,
+      "checked_box_correct": 0,
+      "checked_box_parsed": 0,
+      "form_recall": 0.7273,
+      "table_refs_recall": 1.0,
+      "table_amounts_recall": 1.0,
+      "board_coverage": 0.5366,
+      "board_token_f1": 0.4396,
+      "requete_mean_f1": 0.9942,
+      "pdf_mean_f1": 0.5959
+    }
+  }
+}

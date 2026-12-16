@@ -1,0 +1,9 @@
+{
+  "category": "checked_box",
+  "stem": "3",
+  "mode": "json_extraction_fr2",
+  "prompt": "Observe les cases à cocher de l'image. Pour chaque motif, la valeur JSON est true si sa case est cochée (un X ou une croix est visible dans la case), false si la case est vide. Réponds UNIQUEMENT avec ce JSON, valeurs true ou false uniquement:\n{\n  \"Défaut d'accès ou d'adressage\": \"\",\n  \"Destinataire inconnu à l'addresse\": \"\",\n  \"Pli refusé par le destinataire\": \"\",\n  \"Pli avisé et non réclamé\": \"\"\n}",
+  "output_tokens": 2217,
+  "gen_seconds": 1.23,
+  "model": "zai-org/GLM-OCR"
+}

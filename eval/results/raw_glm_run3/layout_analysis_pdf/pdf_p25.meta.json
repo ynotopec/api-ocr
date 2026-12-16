@@ -1,0 +1,9 @@
+{
+  "category": "layout_analysis_pdf",
+  "stem": "pdf_p25",
+  "run": 3,
+  "mode": "parsing",
+  "output_tokens": 3828,
+  "gen_seconds": 1.3,
+  "model": "zai-org/GLM-OCR"
+}

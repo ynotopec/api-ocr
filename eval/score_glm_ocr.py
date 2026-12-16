@@ -50,12 +50,47 @@ def parse_bool(v) -> bool | None:
     return None
 
 
+def clean_glm_output(text: str) -> str:
+    """Nettoie l'artéfact de décodage GLM-OCR : dérive de tokens <|image|> au
+    début de la sortie, suivie de l'écho du prompt. Le contenu réel vient après.
+    (Artefact vérifié : 1 seule vague, 0 contenu entre vagues, sur les 4 fichiers
+    audités — structure vague → écho prompt → contenu.)"""
+    t = re.sub(r"(?:<\|image\|>\s*)+", "", text)
+    t = re.sub(r"^\s*Text Recognition:\s*\n?", "", t)
+    return t.strip()
+
+
+def write_clean_copies(run_dir: Path) -> Path:
+    """Copie nettoyée d'un run dans raw_glm_runN_clean/ (origins préservés)."""
+    clean_dir = run_dir.parent / (run_dir.name + "_clean")
+    if clean_dir.exists():
+        return clean_dir
+    for src in run_dir.rglob("*.md"):
+        rel = src.relative_to(run_dir)
+        dst = clean_dir / rel
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        dst.write_text(clean_glm_output(src.read_text(encoding="utf-8")), encoding="utf-8")
+    return clean_dir
+
+
 def extract_json(text: str) -> dict | None:
-    """Extrait le premier bloc {...} du texte et le parse (tolérant)."""
-    m = re.search(r"\{.*\}", text, re.DOTALL)
-    if not m:
-        return None
-    block = m.group(0)
+    """Extrait le JSON de réponse du modèle : bloc délimité (fence) d'abord,
+    puis dernier bloc {...} plat parseable (l'écho du prompt contient aussi un
+    schema vide, la réponse du modèle vient après → on prend la DERNIÈRE)."""
+    text_clean = clean_glm_output(text)
+    for m in re.finditer(r"```\s*(?:json)?\s*(\{.*?\})\s*```", text_clean, re.DOTALL):
+        obj = _try_load_obj(m.group(1))
+        if obj is not None:
+            return obj
+    blocks = re.findall(r"\{[^{}]*\}", text_clean, re.DOTALL)
+    for block in reversed(blocks):
+        obj = _try_load_obj(block)
+        if obj is not None:
+            return obj
+    return None
+
+
+def _try_load_obj(block: str):
     for candidate in (block, re.sub(r",\s*([}\]])", r"\1", block)):
         try:
             obj = json.loads(candidate)
@@ -72,7 +107,7 @@ def score_json_probe(variant: str) -> dict:
     d = RESULTS / f"raw_glm_cb_{variant}"
     for n in range(1, 6):
         f = d / f"{n}.md"
-        out = f.read_text(encoding="utf-8") if f.exists() else ""
+        out = clean_glm_output(f.read_text(encoding="utf-8")) if f.exists() else ""
         gt = load_gt_labels(n)
         obj = extract_json(out)
         row = {}
@@ -166,11 +201,12 @@ def main() -> None:
     per_run = []
     for d in run_dirs:
         tag = d.name.replace("raw_glm_", "")
-        print(f"[score] {tag} ...", flush=True)
-        per_run.append((tag, score_run(d)))
+        clean_d = write_clean_copies(d)
+        print(f"[score] {tag} (sortie nettoyée) ...", flush=True)
+        per_run.append((tag, score_run(clean_d)))
 
     probes = {}
-    for variant in ("zh", "fr"):
+    for variant in ("zh", "fr", "zh2", "fr2"):
         d = RESULTS / f"raw_glm_cb_{variant}"
         if d.exists():
             probes[variant] = score_json_probe(variant)
