@@ -117,26 +117,27 @@ Le champ `temperature` n'est plus envoyé du tout ; le défaut du gateway s'appl
 - La régression pré-changement d'ai-vision sur les cases ciblées (run1 70 % > max post 60 %)
   se confirme dans les deux modes (défaut max 60 % également).
 
-## Tableau synthétique final — décision OCR (dataset « OCR-TO SEND », 2026-12-11)
+## Tableau synthétique final — décision OCR (dataset « OCR-TO SEND », 2026-12-16)
 
-Trois moteurs, un dataset, ground truth figé dans `eval/dataset/`. Gateway : n=4 runs temp=0
+Quatre moteurs, un dataset, ground truth figé dans `eval/dataset/`. Gateway : n=4 runs temp=0
 (run2-5) et n=3 runs défaut (run6-8). **LightOnOCR : n=3 runs transcription (série de variance)
-+ probe `grounding`** (sampling t=0.2, repetition_penalty, resize 2048). Cases ciblées gateway
-= probe dédié ; LightOnOCR n'accepte pas de prompt libre (hors distribution selon sa carte
-modèle) → testé en mode `grounding`, son seul mode structuré.
++ probe `grounding`** (sampling t=0.2, repetition_penalty, resize 2048). **GLM-OCR (zai-org,
+0,9B, MIT) : n=3 runs parsing glouton + 4 variantes de probe JSON cases** (ajout 2026-12-16).
+Cases ciblées gateway = probe dédié ; LightOnOCR n'accepte pas de prompt libre (carte modèle)
+→ mode `grounding` ; GLM-OCR → extraction JSON à schéma strict (format documenté).
 
-| Critère | **LightOnOCR-3-4B** (local, GPU) | **ai-vision** (gateway, temp=0) | **ai-thinking** (gateway, temp=0) |
-|---|---|---|---|
-| Cases — prompt générique (20 états) | 23 % (σ 9 ; 10–30) | 0 % (ne rend aucun état) | 9 % (1,75/20) |
-| Cases — prompt ciblé / structuré | 20 % grounding (présence seule, sans état) | 55 % (σ 3,5) | **80 %** (σ 7,9 ; 70→90 ↗) |
-| Form — rappel membres GT | **73 %** (σ 0) | 66 % | 64 % |
-| Table — réf. / montants | 90 % (σ 0) / **100 %** (σ 0) | **95 %** / 99 % | 92 % / 98 % |
-| Board — couverture / F1 | 87 % (σ 1) / 0,57 (σ 0,03) | **96 %** / 0,69 | 95 % / **0,71** |
-| Requête — F1 tokens | **0,986** (σ 0,001) | **0,986** | 0,978 |
-| PDF natif — F1 tokens | 0,858 (σ 0,001) | 0,89 | **0,90** |
-| Stabilité inter-runs (doc. dactylo) | **σ≈0 — plus reproductible que le gateway** | similarité texte 83 % | similarité texte 83 % |
-| Latence | ~40 s/item (5-185 s), 11-17 tok/s | **6,5-8,9 s/item** | 8,7-10,1 s/item |
-| Sensibilité température | sampling imposé (greedy = boucles) | indifférent | **défaut dégradé** (cases 68 %, σ 14) |
+| Critère | **LightOnOCR-3-4B** (local, GPU) | **GLM-OCR 0,9B** (local, GPU) | **ai-vision** (gateway, temp=0) | **ai-thinking** (gateway, temp=0) |
+|---|---|---|---|---|
+| Cases — prompt générique (20 états) | 23 % (σ 9 ; 10–30) | 0 % (parsing) | 0 % (ne rend aucun état) | 9 % (1,75/20) |
+| Cases — prompt ciblé / structuré | 20 % grounding (présence seule, sans état) | 30 % (JSON zh2 explicite ; biais « non cochée ») | 55 % (σ 3,5) | **80 %** (σ 7,9 ; 70→90 ↗) |
+| Form — rappel membres GT | **73 %** (σ 0) | **73 %** (σ 0) | 66 % | 64 % |
+| Table — réf. / montants | 90 % (σ 0) / **100 %** (σ 0) | **100 %** (σ 0) / **100 %** (σ 0) | **95 %** / 99 % | 92 % / 98 % |
+| Board — couverture / F1 | 87 % (σ 1) / 0,57 (σ 0,03) | 54 % (σ 0) / 0,44 (σ 0) | **96 %** / 0,69 | 95 % / **0,71** |
+| Requête — F1 tokens | **0,986** (σ 0,001) | **0,994** (σ 0) | **0,986** | 0,978 |
+| PDF natif — F1 tokens | 0,858 (σ 0,001) | 0,596 (σ 0 ; p25 = 0, échec réel) | 0,89 | **0,90** |
+| Stabilité inter-runs | σ≈0 sur dactylo, σ 9,4 sur cases | **σ=0 partout — déterminisme parfait** | similarité texte 83 % | similarité texte 83 % |
+| Latence | ~40 s/item (5-185 s), 11-17 tok/s | **~6,3 s/item (250-300 tok/s)** | **6,5-8,9 s/item** | 8,7-10,1 s/item |
+| Sensibilité température | sampling imposé (greedy = boucles) | greedy → déterministe | indifférent | **défaut dégradé** (cases 68 %, σ 14) |
 
 ① LightOnOCR ne peut pas recevoir le prompt libre du gateway (carte modèle : prompt vide ou
 `grounding` uniquement). Son test « ciblé » est donc le mode `grounding` — qui rend la
@@ -144,21 +145,35 @@ modèle) → testé en mode `grounding`, son seul mode structuré.
 jamais émis sur les 5 images). Le 23 % générique est la moyenne de 3 runs transcription
 (σ 9,4 ; run2 retombe à 10 %).
 
+② GLM-OCR — **artéfact de décodage** : la sortie commence par une dérive de tokens
+`<|image|>` (1 500-3 800 par item) suivie de l'écho du prompt ; le contenu réel vient après.
+Nettoyage obligatoire avant tout scoring/consommation (`clean_glm_output`, copies dans
+`raw_glm_run*_clean/`). Probes cases : zh (format documenté) 0 % — descriptions anglaises au
+lieu de booléens ; fr 15 % ; **zh2 (consigne true/false explicite) 30 %** (8 états rendus,
+6 justes — biais systématique « non cochée » : X manqués sur img2/img5) ; fr2 0 %. PDF p25 :
+F1 = 0 réel — la footnote que les 3 autres moteurs captent (≥ 0,87) est manquée.
+
 ### Conclusion
 
-1. **Meilleur moteur OCR du panel : `ai-thinking` via le gateway avec `temperature=0`** —
-   champion cases ciblées (80 %, en hausse 70→90 sur 4 runs), meilleur board F1 et PDF F1,
-   requête 0,978 stable (σ=0). Coût : ~9 s/item, 2e latence.
+1. **Meilleur moteur OCR généraliste du panel : `ai-thinking` via le gateway avec
+   `temperature=0`** — champion cases ciblées (80 %, en hausse 70→90 sur 4 runs), meilleur
+   board F1 et PDF F1, requête 0,978 stable. Coût : ~9 s/item, 2e latence.
 2. **`ai-vision` (temp=0 ou défaut) : option vitesse** — 6,5-8,9 s/item, équivalent partout
    sauf cases à cocher (55 %). À réserver au volume/transcription simple.
 3. **Toujours envoyer `temperature=0` explicitement** : le défaut du gateway est échantillonné
    (stabilité inter-runs 72-78 %) et fait chute ai-thinking sur les cases (80→68 %, σ doublé).
-4. **LightOnOCR-3-4B : niche locale, variance mesurée** — très stable sur documents
-   dactylographiés (form/table/requête/PDF σ≈0, **plus reproductible que le gateway à temp=0**),
-   meilleur rappel form (73 %) et montants table (100 %). Mais faible et instable sur les cases
-   (générique 23 % σ 9 ; grounding 20 %, présence seule sans état), board F1 bas (0,57),
-   4-6× plus lent (~40 s/item), config critique (sampling + repetition_penalty + redressement
-   des scans ; greedy = boucles infinies).
-5. **Choix recommandé** : gateway `ai-thinking` + `temperature=0` pour la production OCR ;
-   LightOnOCR en local si souveraineté des données, documents manuscrits, ou quand une sortie
-   reproductible (σ≈0 sur dactylos) est exigée (audit, traçabilité).
+4. **LightOnOCR-3-4B : niche locale** — très stable sur documents dactylographiés
+   (σ≈0), meilleur rappel form (73 %, ex æquo) et montants table (100 %), manuscrits/Cerfa
+   éprouvés. Mais faible et instable sur les cases (23 % σ 9), board F1 bas (0,57),
+   4-6× plus lent, config critique (sampling + repetition_penalty + redressement des scans).
+5. **GLM-OCR (0,9B) : le spécialiste extraction structurée reproductible** — meilleur du panel
+   sur table (100 %/100 %), requête (0,994) et form (73 %, ex æquo LightOnOCR), avec un
+   **déterminisme parfait (σ=0 sur toutes les métriques, y compris cases)** à la vitesse du
+   gateway (~6,3 s/item, 250-300 tok/s). Mais : plus faible du panel sur board (54 %), échec
+   réel sur page graphique à footnote (PDF p25), cases limitées (30 % avec biais « non
+   cochée »), et artefact `<|image|>` + écho de prompt à nettoyer systématiquement. MIT,
+   2,6 Go, support transformers natif.
+6. **Choix recommandé** : `ai-thinking` + `temperature=0` pour la production OCR
+   généraliste ; **GLM-OCR en local pour l'extraction structurée soumise à audit/traçabilité**
+   (tables, formulaires — déterminisme σ=0 unique du panel) ; LightOnOCR pour manuscrits et
+   souveraineté des données.
