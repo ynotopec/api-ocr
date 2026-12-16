@@ -119,26 +119,28 @@ Le champ `temperature` n'est plus envoyé du tout ; le défaut du gateway s'appl
 
 ## Tableau synthétique final — décision OCR (dataset « OCR-TO SEND », 2026-12-16)
 
-Cinq moteurs, un dataset, ground truth figé dans `eval/dataset/`. Gateway : n=4 runs temp=0
+Six moteurs, un dataset, ground truth figé dans `eval/dataset/`. Gateway : n=4 runs temp=0
 (run2-5) et n=3 runs défaut (run6-8). **LightOnOCR : n=3 runs transcription (série de variance)
 + probe `grounding`** (sampling t=0.2, repetition_penalty, resize 2048). **GLM-OCR (zai-org,
 0,9B, MIT) : n=3 runs parsing glouton + 4 variantes de probe JSON cases**. **Unlimited-OCR-2
 (baidu, 3,3B) : n=3 runs parsing glouton + NoRepeatNGram + 2 variantes de probe JSON cases**.
-Cases ciblées gateway = probe dédié ; LightOnOCR n'accepte pas de prompt libre (carte modèle)
-→ mode `grounding` ; GLM-OCR et Unlimited-OCR-2 → extraction JSON à schéma strict.
+**docling (2.159, pipeline RT-DETR + TableFormer + EasyOCR fr/en) : n=3 runs conversion
+native** — pas de prompt libre (probe cases N/A). Cases ciblées gateway = probe dédié ;
+LightOnOCR n'accepte pas de prompt libre (carte modèle) → mode `grounding` ; GLM-OCR et
+Unlimited-OCR-2 → extraction JSON à schéma strict.
 
-| Critère | **LightOnOCR-3-4B** (local, GPU) | **GLM-OCR 0,9B** (local, GPU) | **Unlimited-OCR-2 3,3B** (local, GPU) | **ai-vision** (gateway, temp=0) | **ai-thinking** (gateway, temp=0) |
-|---|---|---|---|---|---|
-| Cases — prompt générique (20 états) | 23 % (σ 9 ; 10–30) | 0 % (parsing) | 0 % (parsing) | 0 % (ne rend aucun état) | 9 % (1,75/20) |
-| Cases — prompt ciblé / structuré | 20 % grounding (présence seule, sans état) | 30 % (JSON zh2 explicite ; biais « non cochée ») | 0 % (probes JSON fr/zh — 0/5 parsés, OOD) | 55 % (σ 3,5) | **80 %** (σ 7,9 ; 70→90 ↗) |
-| Form — rappel membres GT | **73 %** (σ 0) | **73 %** (σ 0) | 64 % (σ 0) | 66 % | 64 % |
-| Table — réf. / montants | 90 % (σ 0) / **100 %** (σ 0) | **100 %** (σ 0) / **100 %** (σ 0) | **100 %** (σ 0) / 97,5 % (σ 0) | **95 %** / 99 % | 92 % / 98 % |
-| Board — couverture / F1 | 87 % (σ 1) / 0,57 (σ 0,03) | 54 % (σ 0) / 0,44 (σ 0) | 7,3 % (σ 0) / 0,02 (σ 0) | **96 %** / 0,69 | 95 % / **0,71** |
-| Requête — F1 tokens | **0,986** (σ 0,001) | **0,994** (σ 0) | 0,977 (σ 0) | **0,986** | 0,978 |
-| PDF natif — F1 tokens | 0,858 (σ 0,001) | 0,596 (σ 0 ; p25 = 0, échec réel) | 0,873 (σ 0) | 0,89 | **0,90** |
-| Stabilité inter-runs | σ≈0 sur dactylo, σ 9,4 sur cases | **σ=0 partout — déterminisme parfait** | **σ=0 partout — déterminisme parfait** | similarité texte 83 % | similarité texte 83 % |
-| Latence | ~40 s/item (5-185 s), 11-17 tok/s | **~6,3 s/item (250-300 tok/s)** | ~30 s/item (~30 tok/s) | **6,5-8,9 s/item** | 8,7-10,1 s/item |
-| Sensibilité température | sampling imposé (greedy = boucles) | greedy → déterministe | greedy → déterministe (NoRepeatNGram **requis**) | indifférent | **défaut dégradé** (cases 68 %, σ 14) |
+| Critère | **LightOnOCR-3-4B** (local, GPU) | **GLM-OCR 0,9B** (local, GPU) | **Unlimited-OCR-2 3,3B** (local, GPU) | **docling 2.159** (pipeline local) | **ai-vision** (gateway, temp=0) | **ai-thinking** (gateway, temp=0) |
+|---|---|---|---|---|---|---|
+| Cases — prompt générique (20 états) | 23 % (σ 9 ; 10–30) | 0 % (parsing) | 0 % (parsing) | 0 % (OCR transcription) | 0 % (ne rend aucun état) | 9 % (1,75/20) |
+| Cases — prompt ciblé / structuré | 20 % grounding (présence seule, sans état) | 30 % (JSON zh2 explicite ; biais « non cochée ») | 0 % (probes JSON fr/zh — 0/5 parsés, OOD) | N/A (pipeline sans prompt) | 55 % (σ 3,5) | **80 %** (σ 7,9 ; 70→90 ↗) |
+| Form — rappel membres GT | **73 %** (σ 0) | **73 %** (σ 0) | 64 % (σ 0) | 45,5 % (σ 0) | 66 % | 64 % |
+| Table — réf. / montants | 90 % (σ 0) / **100 %** (σ 0) | **100 %** (σ 0) / **100 %** (σ 0) | **100 %** (σ 0) / 97,5 % (σ 0) | 90 % (σ 0) / 97,5 % (σ 0) | **95 %** / 99 % | 92 % / 98 % |
+| Board — couverture / F1 | 87 % (σ 1) / 0,57 (σ 0,03) | 54 % (σ 0) / 0,44 (σ 0) | 7,3 % (σ 0) / 0,02 (σ 0) | 4,9 % (σ 0) / 0,098 (σ 0) | **96 %** / 0,69 | 95 % / **0,71** |
+| Requête — F1 tokens | **0,986** (σ 0,001) | **0,994** (σ 0) | 0,977 (σ 0) | 0,796 (σ 0) | **0,986** | 0,978 |
+| PDF natif — F1 tokens | 0,858 (σ 0,001) | 0,596 (σ 0 ; p25 = 0, échec réel) | 0,873 (σ 0) | **0,916** (σ 0) | 0,89 | 0,90 |
+| Stabilité inter-runs | σ≈0 sur dactylo, σ 9,4 sur cases | **σ=0 partout — déterminisme parfait** | **σ=0 partout — déterminisme parfait** | **σ=0 partout — déterminisme parfait** | similarité texte 83 % | similarité texte 83 % |
+| Latence | ~40 s/item (5-185 s), 11-17 tok/s | ~6,3 s/item (250-300 tok/s) | ~30 s/item (~30 tok/s) | **~3 s/item** (PDF 0,17 s) | 6,5-8,9 s/item | 8,7-10,1 s/item |
+| Sensibilité température | sampling imposé (greedy = boucles) | greedy → déterministe | greedy → déterministe (NoRepeatNGram **requis**) | N/A (pas d'échantillonnage) | indifférent | **défaut dégradé** (cases 68 %, σ 14) |
 
 ① LightOnOCR ne peut pas recevoir le prompt libre du gateway (carte modèle : prompt vide ou
 `grounding` uniquement). Son test « ciblé » est donc le mode `grounding` — qui rend la
@@ -164,6 +166,19 @@ squelette JSON vide + boucle dégénérée (0/5 parsés — pire que GLM qui par
 L'échec board est réel : 6 mots GT sur 128 présents — le modèle a rendu une grille de tableau
 vide au lieu de lire les post-its. Sa signature « horizon multi-page illimité » (SOTA
 MPDocBench/MarathonDocBench) n'est pas testée ici (protocole par page, pour comparabilité).
+
+④ docling — pas un VLM mais un **pipeline** (RT-DETR layout + TableFormer + EasyOCR fr/en) :
+pas de chemin prompt libre → probe cases N/A. Deux artefacts corrigés en test : (1) l'export
+par défaut (`export_to_markdown`) sous-comptait — textes nicheurs dans les images
+(`traverse_pictures=False`) et pieds de page filtrés (page 24 du PDF → `<!-- image -->` seul,
+alors que 6 items texte existaient dans le document) → `full_export()` utilisé
+(traverse_pictures=True + ajout des items doc.texts filtrés, dédoublonnage) ; (2) mélange
+d'engins — les images tombaient sur OcrAutoOptions→RapidOCR pendant que les PDF utilisaient
+l'EasyOCR configuré (non installé) → easyocr installé et Forcé sur les deux formats (pdf +
+image). PDF natif = hybride couche texte + OCR de repli (0,17 s/page) — proposition de valeur
+confirmée : **meilleur PDF F1 du panel (91,6 %)**. Bruit EasyOCR : bon rappel (0,79-0,88) mais
+précision bruitée (0,68-0,93) sur dactylo ; écriture manuscrite (board 4,9 %) et formulaires
+(45,5 %) = faiblesses nettes.
 
 ### Conclusion
 
@@ -192,8 +207,15 @@ MPDocBench/MarathonDocBench) n'est pas testée ici (protocole par page, pour com
    form 64 %. Deux contraintes d'usage : NoRepeatNGram obligatoire (boucles sinon) et sortie
    layout BLOCK/FORK à nettoyer. Sa signature « horizon illimité » multi-page n'est pas testée
    ici (protocole par page).
-7. **Choix recommandé** : `ai-thinking` + `temperature=0` pour la production OCR
+7. **docling (pipeline RT-DETR + TableFormer + EasyOCR) : le spécialiste PDF numériques à
+   couche texte** — meilleur PDF natif du panel (91,6 %, couche texte native + OCR de repli,
+   0,17 s/page) et **latence la plus faible (~3 s/item)**, σ=0 parfait. Mais pire du panel sur
+   board (4,9 % — post-its manuscrits OOD pour EasyOCR) et form (45,5 %), précision bruitée sur
+   dactylo (requête 79,6 % contre 97-99 % pour les VLM), pas de chemin prompt (cases 0 %,
+   probe N/A). Export markdown par défaut à compléter (traverse_pictures + items filtrés).
+8. **Choix recommandé** : `ai-thinking` + `temperature=0` pour la production OCR
    généraliste ; **GLM-OCR en local pour l'extraction structurée soumise à audit/traçabilité**
-   (tables, formulaires — déterminisme σ=0, 6,3 s/item) ; **Unlimited-OCR-2 pour documents
-   longs/multi-page et extraction layout avec bounding boxes** (signature non testée ici,
-   serving SGLang dédié) ; LightOnOCR pour manuscrits et souveraineté des données.
+   (tables, formulaires — déterminisme σ=0, 6,3 s/item) ; **docling pour PDF numériques à
+   couche texte** (meilleur PDF F1 du panel, ~3 s/item, σ=0, MIT) ; **Unlimited-OCR-2 pour
+   documents longs/multi-page et extraction layout avec bounding boxes** (signature non testée
+   ici, serving SGLang dédié) ; LightOnOCR pour manuscrits et souveraineté des données.
