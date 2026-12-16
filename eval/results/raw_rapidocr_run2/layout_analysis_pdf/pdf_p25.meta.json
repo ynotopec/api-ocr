@@ -1,0 +1,9 @@
+{
+  "category": "layout_analysis_pdf",
+  "stem": "pdf_p25",
+  "run": 2,
+  "mode": "rapidocr_rendered_pdf_200dpi",
+  "chars": 121,
+  "seconds": 1.67,
+  "model": "rapidocr 3.10.1 (PP-OCRv6 multi small, ONNX Runtime CPU)"
+}

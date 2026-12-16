@@ -1,0 +1,10 @@
+{
+  "category": "layout_analysis",
+  "stem": "3",
+  "source": "layout_analysis/requete/3.png",
+  "mode": "rapidocr_onnxruntime_cpu",
+  "run": 2,
+  "chars": 3642,
+  "seconds": 3.97,
+  "model": "rapidocr 3.10.1 (PP-OCRv6 multi small, ONNX Runtime CPU)"
+}

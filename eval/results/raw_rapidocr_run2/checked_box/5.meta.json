@@ -1,0 +1,10 @@
+{
+  "category": "checked_box",
+  "stem": "5",
+  "source": "checked_box/5.png",
+  "mode": "rapidocr_onnxruntime_cpu",
+  "run": 2,
+  "chars": 173,
+  "seconds": 1.53,
+  "model": "rapidocr 3.10.1 (PP-OCRv6 multi small, ONNX Runtime CPU)"
+}

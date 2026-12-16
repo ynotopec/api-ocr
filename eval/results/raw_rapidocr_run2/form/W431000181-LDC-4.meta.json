@@ -1,0 +1,10 @@
+{
+  "category": "form",
+  "stem": "W431000181-LDC-4",
+  "source": "form/W431000181-LDC-4.png",
+  "mode": "rapidocr_onnxruntime_cpu",
+  "run": 2,
+  "chars": 858,
+  "seconds": 1.65,
+  "model": "rapidocr 3.10.1 (PP-OCRv6 multi small, ONNX Runtime CPU)"
+}

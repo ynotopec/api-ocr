@@ -1,0 +1,10 @@
+{
+  "category": "board",
+  "stem": "PaperBoard",
+  "source": "board/PaperBoard.jpg",
+  "mode": "rapidocr_onnxruntime_cpu",
+  "run": 2,
+  "chars": 1401,
+  "seconds": 3.98,
+  "model": "rapidocr 3.10.1 (PP-OCRv6 multi small, ONNX Runtime CPU)"
+}

@@ -1,0 +1,152 @@
+{
+  "variance_runs": [
+    "run1",
+    "run2",
+    "run3"
+  ],
+  "variance": {
+    "checked_box_accuracy": {
+      "label": "Cases — exactitude (parsing OCR)",
+      "mean": 0.0,
+      "pstdev": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "n": 3,
+      "per_run": {
+        "run1": 0.0,
+        "run2": 0.0,
+        "run3": 0.0
+      }
+    },
+    "form_recall": {
+      "label": "Form — rappel membres",
+      "mean": 0.6364,
+      "pstdev": 0.0,
+      "min": 0.6364,
+      "max": 0.6364,
+      "n": 3,
+      "per_run": {
+        "run1": 0.6364,
+        "run2": 0.6364,
+        "run3": 0.6364
+      }
+    },
+    "table_refs_recall": {
+      "label": "Table — rappel références",
+      "mean": 1.0,
+      "pstdev": 0.0,
+      "min": 1.0,
+      "max": 1.0,
+      "n": 3,
+      "per_run": {
+        "run1": 1.0,
+        "run2": 1.0,
+        "run3": 1.0
+      }
+    },
+    "table_amounts_recall": {
+      "label": "Table — rappel montants",
+      "mean": 1.0,
+      "pstdev": 0.0,
+      "min": 1.0,
+      "max": 1.0,
+      "n": 3,
+      "per_run": {
+        "run1": 1.0,
+        "run2": 1.0,
+        "run3": 1.0
+      }
+    },
+    "board_coverage": {
+      "label": "Board — couverture post-its",
+      "mean": 0.5854,
+      "pstdev": 0.0,
+      "min": 0.5854,
+      "max": 0.5854,
+      "n": 3,
+      "per_run": {
+        "run1": 0.5854,
+        "run2": 0.5854,
+        "run3": 0.5854
+      }
+    },
+    "board_token_f1": {
+      "label": "Board — F1 tokens",
+      "mean": 0.3286,
+      "pstdev": 0.0,
+      "min": 0.3286,
+      "max": 0.3286,
+      "n": 3,
+      "per_run": {
+        "run1": 0.3286,
+        "run2": 0.3286,
+        "run3": 0.3286
+      }
+    },
+    "requete_mean_f1": {
+      "label": "Requête — F1 moyen",
+      "mean": 0.9611,
+      "pstdev": 0.0,
+      "min": 0.9611,
+      "max": 0.9611,
+      "n": 3,
+      "per_run": {
+        "run1": 0.9611,
+        "run2": 0.9611,
+        "run3": 0.9611
+      }
+    },
+    "pdf_mean_f1": {
+      "label": "PDF rendu 200 dpi — F1 moyen",
+      "mean": 0.9092,
+      "pstdev": 0.0,
+      "min": 0.9092,
+      "max": 0.9092,
+      "n": 3,
+      "per_run": {
+        "run1": 0.9092,
+        "run2": 0.9092,
+        "run3": 0.9092
+      }
+    }
+  },
+  "per_run_raw": {
+    "run1": {
+      "checked_box_accuracy": 0.0,
+      "checked_box_correct": 0,
+      "checked_box_parsed": 0,
+      "form_recall": 0.6364,
+      "table_refs_recall": 1.0,
+      "table_amounts_recall": 1.0,
+      "board_coverage": 0.5854,
+      "board_token_f1": 0.3286,
+      "requete_mean_f1": 0.9611,
+      "pdf_mean_f1": 0.9092
+    },
+    "run2": {
+      "checked_box_accuracy": 0.0,
+      "checked_box_correct": 0,
+      "checked_box_parsed": 0,
+      "form_recall": 0.6364,
+      "table_refs_recall": 1.0,
+      "table_amounts_recall": 1.0,
+      "board_coverage": 0.5854,
+      "board_token_f1": 0.3286,
+      "requete_mean_f1": 0.9611,
+      "pdf_mean_f1": 0.9092
+    },
+    "run3": {
+      "checked_box_accuracy": 0.0,
+      "checked_box_correct": 0,
+      "checked_box_parsed": 0,
+      "form_recall": 0.6364,
+      "table_refs_recall": 1.0,
+      "table_amounts_recall": 1.0,
+      "board_coverage": 0.5854,
+      "board_token_f1": 0.3286,
+      "requete_mean_f1": 0.9611,
+      "pdf_mean_f1": 0.9092
+    }
+  },
+  "note": "RapidOCR = moteur OCR pur (PP-OCRv6 multi small ONNX, CPU), pas de layout/tableaux/prompt libre → probe cases N/A ; PDF = pages rendues en PNG 200 dpi puis OCR (pas de couche texte native) ; décodage glouton → déterministe"
+}

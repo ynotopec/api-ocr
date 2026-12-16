@@ -1,0 +1,10 @@
+{
+  "category": "table",
+  "stem": "tableau",
+  "source": "table/tableau.png",
+  "mode": "rapidocr_onnxruntime_cpu",
+  "run": 3,
+  "chars": 1817,
+  "seconds": 4.32,
+  "model": "rapidocr 3.10.1 (PP-OCRv6 multi small, ONNX Runtime CPU)"
+}
