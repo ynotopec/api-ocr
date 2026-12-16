@@ -1,0 +1,11 @@
+{
+  "category": "form",
+  "stem": "W442007385-LDC-1",
+  "source": "form/W442007385-LDC-1.png",
+  "mode": "parsing_default_prompt",
+  "run": 3,
+  "output_tokens": 324,
+  "gen_seconds": 9.71,
+  "model": "baidu/Unlimited-OCR-2",
+  "decoding": "greedy (temperature=0.0), max_new_tokens=4096, NoRepeatNGram ngram_size=35 window=128 (défaut serving officiel)"
+}

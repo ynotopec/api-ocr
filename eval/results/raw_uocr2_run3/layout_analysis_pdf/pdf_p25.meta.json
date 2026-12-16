@@ -1,0 +1,9 @@
+{
+  "category": "layout_analysis_pdf",
+  "stem": "pdf_p25",
+  "run": 3,
+  "mode": "parsing_default_prompt",
+  "output_tokens": 98,
+  "gen_seconds": 2.9,
+  "model": "baidu/Unlimited-OCR-2"
+}

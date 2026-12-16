@@ -1,0 +1,11 @@
+{
+  "category": "checked_box",
+  "stem": "3",
+  "source": "checked_box/3.png",
+  "mode": "parsing_default_prompt",
+  "run": 3,
+  "output_tokens": 863,
+  "gen_seconds": 20.47,
+  "model": "baidu/Unlimited-OCR-2",
+  "decoding": "greedy (temperature=0.0), max_new_tokens=4096, NoRepeatNGram ngram_size=35 window=128 (défaut serving officiel)"
+}
